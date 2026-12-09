@@ -1,0 +1,3 @@
+# Figuras
+
+Gráficas finales revisadas.

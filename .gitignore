@@ -1,0 +1,33 @@
+﻿
+# Entornos Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Configuracion privada
+.env
+.env.local
+
+# Datos locales y pesados
+/Datos/Originales/*
+/Datos/Procesados/*
+/Resultados/Capas/*
+*.tif
+*.tiff
+*.ovr
+*.aux.xml
+*.zip
+*.7z
+
+# Excepciones de documentacion
+!README.md
+!.gitkeep
+
+# Archivos temporales
+Thumbs.db
+.DS_Store
+~$*
+
+/config.local.json

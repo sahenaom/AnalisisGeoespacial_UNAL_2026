@@ -1,0 +1,3 @@
+# Figuras
+
+Figuras del manuscrito.
