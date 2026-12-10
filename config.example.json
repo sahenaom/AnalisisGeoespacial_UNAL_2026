@@ -1,60 +1,70 @@
 {
-  "base_datos": "../..",
-  "fuentes": {
-    "dem": {
-      "ruta": "DEM_MED/DEM_VALLE.tif",
-      "tipo": "raster",
-      "nota": "Modelo de elevación; confirmar DTM, unidades y fuente"
-    },
-    "manzanas": {
-      "ruta": "Datos_Geograficos/DANE_CNPV_2018/Manzanas_AMVA_CNPV2018.gpkg",
-      "tipo": "vector",
-      "nota": "Censo 2018; revisar atributos y capas"
-    },
-    "equipamientos": {
-      "ruta": "Datos_Geograficos/Insumos_Accesibilidad/Equipamientos_DANE_2024_AMVA.geojson",
-      "tipo": "vector",
-      "nota": "Equipamientos; fuente y fecha por validar"
-    },
-    "unidades_economicas": {
-      "ruta": "Datos_Geograficos/Insumos_Accesibilidad/Unidades_economicas_AMVA.geojson",
-      "tipo": "vector",
-      "nota": "Actividades económicas; no equivale a empleos"
-    },
-    "macrozonas": {
-      "ruta": "EOD_2025_AMVA/Macrozonas_EOD_2025_depuradas.geojson",
-      "tipo": "vector",
-      "nota": "Geometría derivada; contrastar con zonificación original"
-    },
-    "matriz_od": {
-      "ruta": "EOD_2025_AMVA/Matriz_OD_2025_AMVA.xlsx",
-      "tipo": "excel",
-      "nota": "Matriz agregada; confirmar definición de viajes y ponderación"
-    },
-    "estaciones": {
-      "ruta": "Transporte Ferroviario/Desarrollo_computacional/EOD_2025_AMVA/Red_Metro/Estaciones_existentes_GeoMedellin.geojson",
-      "tipo": "vector",
-      "nota": "Estaciones existentes; revisar vigencia y cobertura"
-    },
-    "lineas": {
-      "ruta": "Transporte Ferroviario/Desarrollo_computacional/EOD_2025_AMVA/Red_Metro/Lineas_existentes_GeoMedellin.geojson",
-      "tipo": "vector",
-      "nota": "Líneas existentes; no incorporar Línea U propuesta"
-    },
-    "limites": {
-      "ruta": "Transporte Ferroviario/Desarrollo_computacional/EOD_2025_AMVA/Figuras_capitulo_1/Limites_municipales_completos.geojson",
-      "tipo": "vector",
-      "nota": "Límites municipales; verificar fuente y atributos"
-    },
-    "vial": {
-      "ruta": "Datos_Geograficos/Red_Vial/Vias_GeoMedellin_3116.json",
-      "tipo": "vector",
-      "nota": "Comprobar formato real y CRS; no asumir por nombre"
-    },
-    "peatonal": {
-      "ruta": "Datos_Geograficos/Red_peatonal_OSM/Calles_y_senderos_OSM.json",
-      "tipo": "vector",
-      "nota": "Comprobar formato real y topología de red"
+    "base_datos": "../..",
+    "fuentes": {
+        "dem": {
+            "ruta": "DEM_MED/DEM_VALLE.tif",
+            "tipo": "raster",
+            "nota": "Modelo de elevación; confirmar DTM, unidades y fuente"
+        },
+        "manzanas": {
+            "ruta": "Datos_Geograficos/DANE_CNPV_2018/Manzanas_AMVA_CNPV2018.gpkg",
+            "tipo": "vector",
+            "nota": "Censo 2018; revisar atributos y capas"
+        },
+        "equipamientos": {
+            "ruta": "Datos_Geograficos/Insumos_Accesibilidad/Equipamientos_DANE_2024_AMVA.geojson",
+            "tipo": "vector",
+            "nota": "Equipamientos; fuente y fecha por validar"
+        },
+        "unidades_economicas": {
+            "ruta": "Datos_Geograficos/Insumos_Accesibilidad/Unidades_economicas_AMVA.geojson",
+            "tipo": "vector",
+            "nota": "Actividades económicas; no equivale a empleos"
+        },
+        "macrozonas": {
+            "ruta": "EOD_2025_AMVA/Macrozonas_EOD_2025_depuradas.geojson",
+            "tipo": "vector",
+            "nota": "Geometría derivada; contrastar con zonificación original"
+        },
+        "matriz_od": {
+            "ruta": "EOD_2025_AMVA/Matriz_OD_2025_AMVA.xlsx",
+            "tipo": "excel",
+            "nota": "Matriz agregada; confirmar definición de viajes y ponderación"
+        },
+        "estaciones": {
+            "ruta": "Transporte Ferroviario/Desarrollo_computacional/EOD_2025_AMVA/Red_Metro/Estaciones_existentes_GeoMedellin.geojson",
+            "tipo": "vector",
+            "nota": "Estaciones existentes; revisar vigencia y cobertura"
+        },
+        "lineas": {
+            "ruta": "Transporte Ferroviario/Desarrollo_computacional/EOD_2025_AMVA/Red_Metro/Lineas_existentes_GeoMedellin.geojson",
+            "tipo": "vector",
+            "nota": "Líneas existentes; no incorporar Línea U propuesta"
+        },
+        "limites": {
+            "ruta": "Analisis Geoespacial/AnalisisGeoespacial_UNAL_2026/Datos/Procesados/Limites_AMVA_IGAC.gpkg",
+            "tipo": "vector",
+            "nota": "Limites municipales IGAC - AMVA"
+        },
+        "vial": {
+            "ruta": "Datos_Geograficos/Red_Vial/Vias_GeoMedellin_3116.json",
+            "tipo": "vector",
+            "nota": "Comprobar formato real y CRS; no asumir por nombre"
+        },
+        "peatonal": {
+            "ruta": "Datos_Geograficos/Red_peatonal_OSM/Calles_y_senderos_OSM.json",
+            "tipo": "vector",
+            "nota": "Comprobar formato real y topología de red"
+        },
+        "limites_heredados": {
+            "ruta": "Transporte Ferroviario/Desarrollo_computacional/EOD_2025_AMVA/Figuras_capitulo_1/Limites_municipales_completos.geojson",
+            "tipo": "vector",
+            "nota": "Límites municipales; verificar fuente y atributos"
+        },
+        "limites_medellin": {
+            "ruta": "Analisis Geoespacial/AnalisisGeoespacial_UNAL_2026/Datos/Procesados/Limite_Medellin_GeoMedellin.gpkg",
+            "tipo": "vector",
+            "nota": "GeoMedellin - delimitacion coherente con POT"
+        }
     }
-  }
 }

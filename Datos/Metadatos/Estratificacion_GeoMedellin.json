@@ -1,0 +1,12 @@
+{
+    "fuente": "GeoMedellín",
+    "servicio": "https://www.medellin.gov.co/servidormapas/rest/services/mapas_nacionales/VC_Distribucion_Poblacional/MapServer/0",
+    "fecha_descarga": "2026-12-10T05:13:47.572564+00:00",
+    "sincronizacion_min": "2026-12-09 02:15:03+00:00",
+    "sincronizacion_max": "2026-12-09 02:15:03+00:00",
+    "registros": 32384,
+    "crs_descarga": "EPSG:4326",
+    "sha256": "e593c50375a5674131cb50c766687535eab5f32712c1446ccebb17251bff7902",
+    "licencia": "Redistribución pendiente de verificar",
+    "observacion": "Estratificación residencial. No constituye una medición directa de pobreza."
+}
