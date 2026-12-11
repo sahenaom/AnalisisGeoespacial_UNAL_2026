@@ -1,0 +1,158 @@
+﻿fuente,campo,valor,registros
+equipamientos,Grupo,02,4061
+equipamientos,SubGrupo,11,1256
+equipamientos,SubGrupo,09,1204
+equipamientos,SubGrupo,03,417
+equipamientos,SubGrupo,04,223
+equipamientos,SubGrupo,10,200
+equipamientos,SubGrupo,05,195
+equipamientos,SubGrupo,14,152
+equipamientos,SubGrupo,07,91
+equipamientos,SubGrupo,01,83
+equipamientos,SubGrupo,08,77
+equipamientos,SubGrupo,06,72
+equipamientos,SubGrupo,02,57
+equipamientos,SubGrupo,12,21
+equipamientos,SubGrupo,15,12
+equipamientos,SubGrupo,13,1
+equipamientos,NomSubgr,Parques y zonas verdes,1256
+equipamientos,NomSubgr,Educación,1204
+equipamientos,NomSubgr,Culto religioso,417
+equipamientos,NomSubgr,Bienestar social,223
+equipamientos,NomSubgr,Salud,200
+equipamientos,NomSubgr,Financiero,195
+equipamientos,NomSubgr,Turístico,152
+equipamientos,NomSubgr,Cultura,91
+equipamientos,NomSubgr,Administración pública,83
+equipamientos,NomSubgr,Transporte,77
+equipamientos,NomSubgr,Recreación y deporte,72
+equipamientos,NomSubgr,Seguridad ciudadana,57
+equipamientos,NomSubgr,Cementerios y servicios funerarios,21
+equipamientos,NomSubgr,Abastecimiento de alimentos,12
+equipamientos,NomSubgr,Atención flora y fauna,1
+equipamientos,Item,03,1220
+equipamientos,Item,01,1051
+equipamientos,Item,06,961
+equipamientos,Item,05,358
+equipamientos,Item,02,152
+equipamientos,Item,04,130
+equipamientos,Item,08,52
+equipamientos,Item,09,43
+equipamientos,Item,07,29
+equipamientos,Item,10,13
+equipamientos,Item,23,11
+equipamientos,Item,27,7
+equipamientos,Item,26,7
+equipamientos,Item,16,6
+equipamientos,Item,15,5
+equipamientos,Item,14,4
+equipamientos,Item,24,4
+equipamientos,Item,20,2
+equipamientos,Item,17,2
+equipamientos,Item,12,2
+equipamientos,Item,21,1
+equipamientos,Item,25,1
+equipamientos,NomItem,Zona verde,931
+equipamientos,NomItem,Básica y media vocacional (escuelas y colegios),841
+equipamientos,NomItem,Parque local,283
+equipamientos,NomItem,Preescolar,277
+equipamientos,NomItem,Iglesia,235
+equipamientos,NomItem,Banco,188
+equipamientos,NomItem,Jardín infantil ICBF,180
+equipamientos,NomItem,Centro de congregación,151
+equipamientos,NomItem,Hotel (LEA),138
+equipamientos,NomItem,Clínica (LEA),74
+equipamientos,NomItem,Educación superior (universidad),46
+equipamientos,NomItem,Estación transporte masivo,44
+equipamientos,NomItem,Biblioteca,37
+equipamientos,NomItem,Institución de la policía,32
+equipamientos,NomItem,Instituto especializado de salud,31
+equipamientos,NomItem,Hogar de la tercera edad (LEA),29
+equipamientos,NomItem,Centro de atención EPS,28
+equipamientos,NomItem,Centro y/o puesto de salud,27
+equipamientos,NomItem,Educación no formal,26
+equipamientos,NomItem,Teatro,26
+equipamientos,NomItem,Terminal de transporte,25
+equipamientos,NomItem,Unidad deportiva,22
+equipamientos,NomItem,Plazoleta y plazuela,20
+equipamientos,NomItem,Notaría,20
+equipamientos,NomItem,Monasterio y seminario (LEA),17
+equipamientos,NomItem,Parque zonal,17
+equipamientos,NomItem,Coliseo,16
+equipamientos,NomItem,Cancha múltiple,15
+equipamientos,NomItem,Técnica y tecnológica,14
+equipamientos,NomItem,Capilla,14
+equipamientos,NomItem,Centro de atención IPS,14
+equipamientos,NomItem,Comando de atención inmediata (CAI),13
+equipamientos,NomItem,Cementerio,13
+equipamientos,NomItem,Casa de la cultura,12
+equipamientos,NomItem,Complejo y/o centro médico,12
+equipamientos,NomItem,Sede o subsede de entidad pública nacional,11
+equipamientos,NomItem,Cancha cubierta,10
+equipamientos,NomItem,Batallón (LEA),10
+equipamientos,NomItem,Museo,10
+equipamientos,NomItem,Centro de atención a población vulnerable y comunidades,9
+equipamientos,NomItem,Hospital,8
+equipamientos,NomItem,Cooperativa,7
+equipamientos,NomItem,Plaza de mercado,7
+equipamientos,NomItem,Funeraria,7
+equipamientos,NomItem,Motel,7
+equipamientos,NomItem,Centro administrativo departamental/municipal,7
+equipamientos,NomItem,Sede entidad pública municipal,7
+equipamientos,NomItem,Paradero de transporte público,6
+equipamientos,NomItem,Inspección de policía,6
+equipamientos,NomItem,Residencias,6
+equipamientos,NomItem,Centro de cultura,5
+equipamientos,NomItem,Centro de acopio,5
+equipamientos,NomItem,Inspección especial,5
+equipamientos,NomItem,Casa de justicia,4
+equipamientos,NomItem,Complejo de rehabilitación,4
+equipamientos,NomItem,Hogar de paso,4
+equipamientos,NomItem,Sede administrativa de servicios públicos de operación,4
+equipamientos,NomItem,Plaza principal,4
+equipamientos,NomItem,Alcaldía municipal,3
+equipamientos,NomItem,Unidad recreativa,3
+equipamientos,NomItem,Cuerpo técnico de investigación - CTI,3
+equipamientos,NomItem,Fiscalía,3
+equipamientos,NomItem,Estación de bomberos,2
+equipamientos,NomItem,Cárcel (LEA),2
+equipamientos,NomItem,Registraduría,2
+equipamientos,NomItem,Complejo deportivo,2
+equipamientos,NomItem,Estadio,2
+equipamientos,NomItem,Comisaría de familia,2
+equipamientos,NomItem,Centro de reclusión de menores y de adultos,1
+equipamientos,NomItem,Estación de ferrocarril,1
+equipamientos,NomItem,Unidad básica de atención - UBA,1
+equipamientos,NomItem,Centro de control de zoonosis y protección ambiental,1
+equipamientos,NomItem,Parque metropolitano,1
+equipamientos,NomItem,Sede o subsede entidad pública departamental,1
+equipamientos,NomItem,Plaza de toros,1
+equipamientos,NomItem,Juzgado,1
+equipamientos,NomItem,Gobernación,1
+equipamientos,NomItem,Parque cementerio,1
+equipamientos,NomItem,Sitios históricos,1
+equipamientos,NomItem,Aeropuerto civil,1
+equipamientos,NomItem,Apartahotel,1
+equipamientos,NomItem,Centro de rehabilitación no penitenciario (LEA),1
+equipamientos,NomItem,Club campestre,1
+equipamientos,NomItem,Albergue de reinsertados (LEA),1
+estaciones,linea,Línea 1,20
+estaciones,linea,Línea A,13
+estaciones,linea,Línea 2,10
+estaciones,linea,Línea T-A,8
+estaciones,linea,Línea B,6
+estaciones,linea,Línea P,4
+estaciones,linea,Línea K,3
+estaciones,linea,Línea J,3
+estaciones,linea,Línea M,2
+estaciones,linea,Línea L,2
+estaciones,linea,Línea H,2
+estaciones,estado,1,69
+estaciones,estado,3,4
+estaciones,tipo,3,30
+estaciones,tipo,1,19
+estaciones,tipo,2,16
+estaciones,tipo,4,8
+estaciones,tipo_est,Estación,45
+estaciones,tipo_est,Parada,18
+estaciones,tipo_est,Paradero,10
