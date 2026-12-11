@@ -1,0 +1,330 @@
+﻿codigo_comuna,nombre_comuna,codigo_barrio,nombre_barrio,area_geografica,poblacion_2025,unidad_especial
+01,Popular,0101,Santo Domingo Savio No.1,Total,23855,False
+01,Popular,0102,Santo Domingo Savio No.2,Total,9311,False
+01,Popular,0103,Popular,Total,25458,False
+01,Popular,0104,Granizal,Total,12018,False
+01,Popular,0105,Moscú No.2,Total,14402,False
+01,Popular,0106,Villa Guadalupe,Total,11465,False
+01,Popular,0107,San Pablo,Total,13458,False
+01,Popular,0108,El Compromiso,Total,4323,False
+01,Popular,0109,Aldea Pablo VI,Total,3184,False
+01,Popular,0110,La Esperanza No.2,Total,3770,False
+01,Popular,0111,La Avanzada,Total,7731,False
+01,Popular,0112,Carpinelo,Total,13096,False
+02,Santa Cruz,0201,La Isla,Total,13660,False
+02,Santa Cruz,0202,Playón de Los Comuneros,Total,11297,False
+02,Santa Cruz,0203,Pablo VI,Total,5319,False
+02,Santa Cruz,0204,La Frontera,Total,6481,False
+02,Santa Cruz,0205,La Francia,Total,15938,False
+02,Santa Cruz,0206,Andalucía,Total,9982,False
+02,Santa Cruz,0207,Villa del Socorro,Total,13685,False
+02,Santa Cruz,0208,Villa Niza,Total,7475,False
+02,Santa Cruz,0209,Moscú No.1,Total,9155,False
+02,Santa Cruz,0210,Santa Cruz,Total,15883,False
+02,Santa Cruz,0211,La Rosa,Total,8854,False
+03,Manrique,0301,La Salle,Total,17623,False
+03,Manrique,0302,Las Granjas,Total,27567,False
+03,Manrique,0303,Campo Valdés No.2,Total,18726,False
+03,Manrique,0304,Santa Inés,Total,18398,False
+03,Manrique,0305,El Raizal,Total,13624,False
+03,Manrique,0306,El Pomar,Total,3996,False
+03,Manrique,0307,Manrique Central No.2,Total,6221,False
+03,Manrique,0308,Manrique Oriental,Total,14162,False
+03,Manrique,0309,Versalles No.1,Total,19058,False
+03,Manrique,0310,Versalles No.2,Total,5454,False
+03,Manrique,0311,La Cruz,Total,10126,False
+03,Manrique,0312,Oriente,Total,4567,False
+03,Manrique,0313,María Cano-Carambolas,Total,7607,False
+03,Manrique,0314,San José La Cima No.1,Total,3004,False
+03,Manrique,0315,San José La Cima No.2,Total,2020,False
+04,Aranjuez,0401,Berlín,Total,12509,False
+04,Aranjuez,0402,San Isidro,Total,19060,False
+04,Aranjuez,0403,Palermo,Total,5652,False
+04,Aranjuez,0404,Bermejal-Los Álamos,Total,9958,False
+04,Aranjuez,0405,Moravia,Total,27237,False
+04,Aranjuez,0407,Sevilla,Total,1669,False
+04,Aranjuez,0408,San Pedro,Total,4505,False
+04,Aranjuez,0409,Manrique Central No.1,Total,8808,False
+04,Aranjuez,0410,Campo Valdés No.1,Total,14505,False
+04,Aranjuez,0411,Las Esmeraldas,Total,8399,False
+04,Aranjuez,0412,La Piñuela,Total,9209,False
+04,Aranjuez,0413,Aranjuez,Total,9360,False
+04,Aranjuez,0414,Brasilia,Total,11972,False
+04,Aranjuez,0415,Miranda,Total,6112,False
+04,Aranjuez,Inst_10,Jardín Botánico,Total,21,True
+04,Aranjuez,Inst_11,Universidad de Antioquia,Total,80,True
+04,Aranjuez,Inst_9,Parque Norte,Total,1,True
+05,Castilla,0501,Toscana,Total,7434,False
+05,Castilla,0502,Las Brisas,Total,8590,False
+05,Castilla,0503,Florencia,Total,11815,False
+05,Castilla,0504,Tejelo,Total,12185,False
+05,Castilla,0505,Boyacá,Total,6148,False
+05,Castilla,0507,Héctor Abad Gómez,Total,3664,False
+05,Castilla,0508,Belalcázar,Total,6138,False
+05,Castilla,0509,Girardot,Total,12144,False
+05,Castilla,0510,Tricentenario,Total,6969,False
+05,Castilla,0511,Castilla,Total,26490,False
+05,Castilla,0513,Francisco Antonio Zea,Total,10245,False
+05,Castilla,0514,Alfonso López,Total,14299,False
+05,Castilla,0517,Caribe,Total,521,False
+05,Castilla,0519,El Progreso,Total,4383,False
+05,Castilla,Inst_1,Plaza de Ferias,Total,0,True
+05,Castilla,Inst_2,Oleoducto,Total,337,True
+05,Castilla,Inst_3,Cementerio Universal,Total,40,True
+05,Castilla,Inst_4,Terminal de Transporte,Total,0,True
+06,Doce de Octubre,0601,Santander,Total,14752,False
+06,Doce de Octubre,0602,Doce de Octubre No.1,Total,16059,False
+06,Doce de Octubre,0603,Doce de Octubre No.2,Total,15813,False
+06,Doce de Octubre,0604,Pedregal,Total,22958,False
+06,Doce de Octubre,0605,La Esperanza,Total,25487,False
+06,Doce de Octubre,0606,San Martín de Porres,Total,18344,False
+06,Doce de Octubre,0607,Kennedy,Total,30871,False
+06,Doce de Octubre,0608,Picacho,Total,21429,False
+06,Doce de Octubre,0609,Picachito,Total,4843,False
+06,Doce de Octubre,0610,Mirador del Doce,Total,5388,False
+06,Doce de Octubre,0611,Progreso No.2,Total,5970,False
+06,Doce de Octubre,0612,El Triunfo,Total,4821,False
+07,Robledo,0702,B. Cerro El Volador,Total,870,False
+07,Robledo,0703,San Germán,Total,9253,False
+07,Robledo,0705,Facultad de Minas U. Nacional,Total,854,False
+07,Robledo,0706,La Pilarica,Total,7352,False
+07,Robledo,0707,Bosques de San Pablo,Total,2252,False
+07,Robledo,0708,Altamira,Total,11576,False
+07,Robledo,0709,Córdoba,Total,9582,False
+07,Robledo,0710,López de  Mesa,Total,4704,False
+07,Robledo,0711,El Diamante,Total,17317,False
+07,Robledo,0712,Aures No.2,Total,24791,False
+07,Robledo,0713,Aures No.1,Total,21671,False
+07,Robledo,0714,Bello Horizonte,Total,7646,False
+07,Robledo,0715,Villa Flora,Total,6081,False
+07,Robledo,0716,Palenque,Total,7999,False
+07,Robledo,0717,Robledo,Total,5404,False
+07,Robledo,0718,Cucaracho,Total,13843,False
+07,Robledo,0719,Fuente Clara,Total,2311,False
+07,Robledo,0720,Santa Margarita,Total,9860,False
+07,Robledo,0722,Olaya Herrera,Total,9661,False
+07,Robledo,0723,Pajarito,Total,6075,False
+07,Robledo,0724,Monteclaro,Total,13822,False
+07,Robledo,0725,Nueva Villa de La Iguaná,Total,2388,False
+07,Robledo,Inst_5,Facultad de Minas,Total,56,True
+07,Robledo,Inst_6,Facultad Veterinaria y Zootecnia U.de.A.,Total,0,True
+07,Robledo,Inst_7,Ecoparque Cerro El Volador,Total,2540,True
+07,Robledo,Inst_8,Universidad Nacional,Total,60,True
+08,Villa Hermosa,0801,Villa Hermosa,Total,11022,False
+08,Villa Hermosa,0802,La Mansión,Total,9996,False
+08,Villa Hermosa,0803,San Miguel,Total,10181,False
+08,Villa Hermosa,0804,La Ladera,Total,2390,False
+08,Villa Hermosa,0805,Batallón Girardot,Total,434,False
+08,Villa Hermosa,0806,Llanaditas,Total,10435,False
+08,Villa Hermosa,0807,Los Mangos,Total,18535,False
+08,Villa Hermosa,0808,Enciso,Total,12722,False
+08,Villa Hermosa,0809,Sucre,Total,6164,False
+08,Villa Hermosa,0810,El Pinal,Total,17579,False
+08,Villa Hermosa,0811,Trece de Noviembre,Total,9199,False
+08,Villa Hermosa,0812,La Libertad,Total,10678,False
+08,Villa Hermosa,0813,Villatina,Total,14689,False
+08,Villa Hermosa,0814,San Antonio,Total,4630,False
+08,Villa Hermosa,0815,Las Estancias,Total,9790,False
+08,Villa Hermosa,0816,Villa Turbay,Total,3858,False
+08,Villa Hermosa,0817,La Sierra,Total,2525,False
+08,Villa Hermosa,0819,Villa Lilliam,Total,4935,False
+09,Buenos Aires,0901,Juan Pablo II,Total,2698,False
+09,Buenos Aires,0902,Barrios de Jesús,Total,12964,False
+09,Buenos Aires,0903,Bomboná No.2,Total,19900,False
+09,Buenos Aires,0904,Los Cerros El Vergel,Total,8720,False
+09,Buenos Aires,0905,Alejandro Echavarría,Total,7788,False
+09,Buenos Aires,0906,Barrio Caicedo,Total,5622,False
+09,Buenos Aires,0907,Buenos Aires,Total,8151,False
+09,Buenos Aires,0908,Miraflores,Total,7940,False
+09,Buenos Aires,0909,Cataluña,Total,11737,False
+09,Buenos Aires,0910,La Milagrosa,Total,6362,False
+09,Buenos Aires,0911,Gerona,Total,9482,False
+09,Buenos Aires,0912,El Salvador,Total,14724,False
+09,Buenos Aires,0913,Loreto,Total,31231,False
+09,Buenos Aires,0914,Asomadera No.1,Total,13080,False
+09,Buenos Aires,0915,Asomadera No.2,Total,1207,False
+09,Buenos Aires,0916,Asomadera No.3,Total,153,False
+09,Buenos Aires,0917,Ocho de Marzo,Total,1911,False
+10,La Candelaria,1001,Prado,Total,9438,False
+10,La Candelaria,1003,Jesús Nazareno,Total,2149,False
+10,La Candelaria,1004,El Chagualo,Total,6573,False
+10,La Candelaria,1005,Estación Villa,Total,661,False
+10,La Candelaria,1006,San Benito,Total,648,False
+10,La Candelaria,1007,Guayaquil,Total,769,False
+10,La Candelaria,1008,Corazón de Jesús,Total,2656,False
+10,La Candelaria,1011,Calle Nueva,Total,283,False
+10,La Candelaria,1012,Perpetuo Socorro,Total,79,False
+10,La Candelaria,1013,Barrio Colón,Total,3076,False
+10,La Candelaria,1014,Las Palmas,Total,8822,False
+10,La Candelaria,1015,Bomboná No.1,Total,7391,False
+10,La Candelaria,1016,Boston,Total,15183,False
+10,La Candelaria,1017,Los Ángeles,Total,6580,False
+10,La Candelaria,1018,Villa Nueva,Total,4616,False
+10,La Candelaria,1019,La Candelaria,Total,3417,False
+10,La Candelaria,1020,San Diego,Total,8686,False
+10,La Candelaria,Inst_12,Hospital San Vicente de Paúl,Total,0,True
+10,La Candelaria,Inst_16,La Alpujarra,Total,1,True
+10,La Candelaria,Inst_17,Centro Administrativo,Total,49,True
+11,Laureles Estadio,1101,Carlos E. Restrepo,Total,3144,False
+11,Laureles Estadio,1102,Suramericana,Total,3966,False
+11,Laureles Estadio,1103,Naranjal,Total,1988,False
+11,Laureles Estadio,1104,San Joaquín,Total,7115,False
+11,Laureles Estadio,1105,Los Conquistadores,Total,9930,False
+11,Laureles Estadio,1107,Bolivariana,Total,3913,False
+11,Laureles Estadio,1108,Laureles,Total,15198,False
+11,Laureles Estadio,1109,Las Acacias,Total,5840,False
+11,Laureles Estadio,1110,La Castellana,Total,12716,False
+11,Laureles Estadio,1111,Lorena,Total,9151,False
+11,Laureles Estadio,1112,El Velódromo,Total,5307,False
+11,Laureles Estadio,1113,Estadio,Total,4844,False
+11,Laureles Estadio,1114,Los Colores,Total,13706,False
+11,Laureles Estadio,1115,Cuarta Brigada,Total,5092,False
+11,Laureles Estadio,1117,Florida Nueva,Total,5726,False
+11,Laureles Estadio,Inst_13,Batallón Cuarta Brigada,Total,1525,True
+11,Laureles Estadio,Inst_14,U.D. Atanasio Girardot,Total,0,True
+11,Laureles Estadio,Inst_15,U.P.B,Total,0,True
+12,La América,1201,Ferrini,Total,5098,False
+12,La América,1202,Calasanz,Total,4578,False
+12,La América,1203,Los Pinos,Total,3290,False
+12,La América,1204,La América,Total,9796,False
+12,La América,1205,La Floresta,Total,10671,False
+12,La América,1206,Santa Lucía,Total,6152,False
+12,La América,1207,El Danubio,Total,5981,False
+12,La América,1208,Campo Alegre,Total,6323,False
+12,La América,1209,Santa Mónica,Total,7703,False
+12,La América,1210,Barrio Cristóbal,Total,7298,False
+12,La América,1211,Simón Bolívar,Total,5327,False
+12,La América,1212,Santa Teresita,Total,7685,False
+12,La América,1213,Calasanz Parte Alta,Total,12131,False
+13,San Javier,1301,El Pesebre,Total,8646,False
+13,San Javier,1302,Blanquizal,Total,12661,False
+13,San Javier,1303,Santa Rosa de Lima,Total,3829,False
+13,San Javier,1304,Los Alcázares,Total,7548,False
+13,San Javier,1305,Metropolitano,Total,3484,False
+13,San Javier,1306,La Pradera,Total,13125,False
+13,San Javier,1307,Juan XXIII La Quiebra,Total,13389,False
+13,San Javier,1308,San Javier No.2,Total,4072,False
+13,San Javier,1309,San Javier No.1,Total,4731,False
+13,San Javier,1310,Veinte de Julio,Total,12043,False
+13,San Javier,1311,Belencito,Total,4314,False
+13,San Javier,1312,Betania,Total,5308,False
+13,San Javier,1313,El Corazón,Total,4397,False
+13,San Javier,1314,Las Independencias,Total,13312,False
+13,San Javier,1315,Nuevos Conquistadores,Total,8842,False
+13,San Javier,1316,El Salado,Total,16258,False
+13,San Javier,1317,Eduardo Santos,Total,4540,False
+13,San Javier,1318,Antonio Nariño,Total,14913,False
+13,San Javier,1319,El Socorro,Total,9485,False
+14,El Poblado,1401,Barrio Colombia,Total,191,False
+14,El Poblado,1403,Villa Carlota,Total,5072,False
+14,El Poblado,1404,Castropol,Total,10510,False
+14,El Poblado,1405,Lalinde,Total,2816,False
+14,El Poblado,1406,Las Lomas No.1,Total,3062,False
+14,El Poblado,1407,Las Lomas No.2,Total,2699,False
+14,El Poblado,1408,Altos del Poblado,Total,4164,False
+14,El Poblado,1409,El Tesoro,Total,10966,False
+14,El Poblado,1410,Los Naranjos,Total,6725,False
+14,El Poblado,1411,Los Balsos No.1,Total,10980,False
+14,El Poblado,1412,San Lucas,Total,9423,False
+14,El Poblado,1413,El Diamante No.2,Total,7526,False
+14,El Poblado,1414,El Castillo,Total,2131,False
+14,El Poblado,1415,Los Balsos No.2,Total,6909,False
+14,El Poblado,1416,Alejandría,Total,5466,False
+14,El Poblado,1417,La Florida,Total,9382,False
+14,El Poblado,1418,El Poblado,Total,386,False
+14,El Poblado,1419,Manila,Total,777,False
+14,El Poblado,1420,Astorga,Total,611,False
+14,El Poblado,1421,Patio Bonito,Total,6323,False
+14,El Poblado,1422,La Aguacatala,Total,2242,False
+14,El Poblado,1423,Santa María de Los Ángeles,Total,7511,False
+15,Guayabal,1502,Tenche,Total,30,False
+15,Guayabal,1503,Trinidad,Total,11438,False
+15,Guayabal,1504,Santa Fé,Total,8555,False
+15,Guayabal,1507,Campo Amor,Total,7457,False
+15,Guayabal,1509,Cristo Rey,Total,14265,False
+15,Guayabal,1510,Guayabal,Total,2176,False
+15,Guayabal,1511,La Colina,Total,18404,False
+15,Guayabal,Inst_19,Parque Juan Pablo II,Total,6737,True
+15,Guayabal,Inst_20,El Rodeo,Total,0,True
+16,Belén,1601,Fátima,Total,8869,False
+16,Belén,1602,Rosales,Total,7094,False
+16,Belén,1603,Belén,Total,9275,False
+16,Belén,1604,Granada,Total,3683,False
+16,Belén,1605,San Bernardo,Total,21905,False
+16,Belén,1606,Las Playas,Total,10803,False
+16,Belén,1607,Diego Echavarría,Total,5871,False
+16,Belén,1608,La Mota,Total,11080,False
+16,Belén,1609,La Hondonada,Total,16348,False
+16,Belén,1610,El Rincón,Total,24912,False
+16,Belén,1611,La Loma de Los Bernal,Total,18466,False
+16,Belén,1612,La Gloria,Total,12988,False
+16,Belén,1613,Altavista,Total,14320,False
+16,Belén,1614,La Palma,Total,6101,False
+16,Belén,1615,Los Alpes,Total,6556,False
+16,Belén,1616,Las Violetas,Total,14227,False
+16,Belén,1617,Las Mercedes,Total,10744,False
+16,Belén,1618,Nueva Villa del Aburrá,Total,2941,False
+16,Belén,1619,Miravalle,Total,4266,False
+16,Belén,1620,El Nogal-Los Almendros,Total,3480,False
+16,Belén,1621,Cerro Nutibara,Total,2266,False
+16,Belén,Inst_18,Cerro Nutibara,Total,34,True
+50,Corregimiento de San Sebastián de Palmitas,5001,La Suiza,Total,472,False
+50,Corregimiento de San Sebastián de Palmitas,5002,La Sucia,Total,229,False
+50,Corregimiento de San Sebastián de Palmitas,5003,Urquitá,Total,392,False
+50,Corregimiento de San Sebastián de Palmitas,5004,Palmitas Sector Central,Total,332,False
+50,Corregimiento de San Sebastián de Palmitas,5005,Volcana Guayabal,Total,456,False
+50,Corregimiento de San Sebastián de Palmitas,5006,La Frisola,Total,544,False
+50,Corregimiento de San Sebastián de Palmitas,5007,La Aldea,Total,684,False
+50,Corregimiento de San Sebastián de Palmitas,5008,Potrera Miserenga,Total,400,False
+60,Corregimiento de San Cristóbal,6001,La Palma,Total,1694,False
+60,Corregimiento de San Cristóbal,6002,El Patio,Total,320,False
+60,Corregimiento de San Cristóbal,6003,El Uvito,Total,281,False
+60,Corregimiento de San Cristóbal,6004,La Cuchilla,Total,201,False
+60,Corregimiento de San Cristóbal,6005,Naranjal,Total,151,False
+60,Corregimiento de San Cristóbal,6006,Boquerón,Total,210,False
+60,Corregimiento de San Cristóbal,6007,San José de La Montaña,Total,446,False
+60,Corregimiento de San Cristóbal,6008,La Ilusión,Total,260,False
+60,Corregimiento de San Cristóbal,6009,Yolombo,Total,311,False
+60,Corregimiento de San Cristóbal,6010,El Carmelo,Total,44,False
+60,Corregimiento de San Cristóbal,6011,El Picacho,Total,3464,False
+60,Corregimiento de San Cristóbal,6012,Pajarito,Total,398,False
+60,Corregimiento de San Cristóbal,6013,Pedregal Alto,Total,7061,False
+60,Corregimiento de San Cristóbal,6014,La Loma,Total,12539,False
+60,Corregimiento de San Cristóbal,6015,Las Playas,Total,629,False
+60,Corregimiento de San Cristóbal,6016,Travesías,Total,7358,False
+60,Corregimiento de San Cristóbal,6017,El Llano,Total,1006,False
+60,Corregimiento de San Cristóbal,AE1,Área de Expansión Pajarito,Total,55867,True
+60,Corregimiento de San Cristóbal,AE2,Área de Expansión San Cristóbal,Total,7894,True
+60,Corregimiento de San Cristóbal,AE3,Eduardo Santos,Total,0,True
+60,Corregimiento de San Cristóbal,AUC1,Cabecera Urbana Corregimiento San Cristóbal,Total,10880,True
+70,Corregimiento de Altavista,7001,Buga Patio Bonito,Total,1835,False
+70,Corregimiento de Altavista,7002,Aguas Frías,Total,617,False
+70,Corregimiento de Altavista,7003,El Corazón El Morro,Total,4255,False
+70,Corregimiento de Altavista,7004,San Pablo,Total,2917,False
+70,Corregimiento de Altavista,7005,Altavista Sector Central,Total,3124,False
+70,Corregimiento de Altavista,7006,La Esperanza,Total,1684,False
+70,Corregimiento de Altavista,7007,San José del Manzanillo,Total,3949,False
+70,Corregimiento de Altavista,7008,El Jardín,Total,414,False
+70,Corregimiento de Altavista,AE4,Área de Expansión El Noral,Total,0,True
+70,Corregimiento de Altavista,AE5,Área de Expansión Altavista,Total,6441,True
+70,Corregimiento de Altavista,AE6,Área de Expansión Belén Rincón,Total,7987,True
+80,Corregimiento de San Antonio de Prado,8001,La Florida,Total,827,False
+80,Corregimiento de San Antonio de Prado,8002,Potrerito,Total,1479,False
+80,Corregimiento de San Antonio de Prado,8003,Montañita,Total,636,False
+80,Corregimiento de San Antonio de Prado,8004,Yarumalito,Total,387,False
+80,Corregimiento de San Antonio de Prado,8005,El Astillero,Total,302,False
+80,Corregimiento de San Antonio de Prado,8006,El Salado,Total,796,False
+80,Corregimiento de San Antonio de Prado,8007,La Verde,Total,2211,False
+80,Corregimiento de San Antonio de Prado,AE7,Área de Expansión San Antonio de Prado,Total,3513,True
+80,Corregimiento de San Antonio de Prado,AUC2,San Antonio de Prado,Total,85375,True
+90,Corregimiento de Santa Elena,9001,Las Palmas,Total,1611,False
+90,Corregimiento de Santa Elena,9002,Media Luna,Total,989,False
+90,Corregimiento de Santa Elena,9003,Piedras Blancas - Matasano,Total,3808,False
+90,Corregimiento de Santa Elena,9004,Barro Blanco,Total,1351,False
+90,Corregimiento de Santa Elena,9005,El Placer,Total,984,False
+90,Corregimiento de Santa Elena,9006,Santa Elena Sector Central,Total,1005,False
+90,Corregimiento de Santa Elena,9007,El Cerro,Total,591,False
+90,Corregimiento de Santa Elena,9008,El Llano SE,Total,1215,False
+90,Corregimiento de Santa Elena,9009,El Plan,Total,2150,False
+90,Corregimiento de Santa Elena,9010,Piedra Gorda,Total,1199,False
+90,Corregimiento de Santa Elena,9011,Mazo,Total,1290,False
