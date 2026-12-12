@@ -1,0 +1,31 @@
+{
+  "crs": "EPSG:3116",
+  "poblacion": "DANE CNPV 2018; punto representativo por manzana",
+  "ambito_principal": "suelo urbano POT",
+  "red": "OSM local, cobertura parcial, piloto con margen interior",
+  "teselas": 12,
+  "max_conector_m": 100.0,
+  "margen_m": 500.0,
+  "umbrales_m": [
+    400,
+    800,
+    1200
+  ],
+  "velocidad_plana_kmh": 4.5,
+  "pendiente": {
+    "habilitado": true,
+    "fraccion_longitud_arcos_pendiente_valida": 0.90403214208945,
+    "motivo": "escenario exploratorio"
+  },
+  "bus_snapshot": "20261209T024317949988Z",
+  "fuente_bus": "Paradas_bus_GeoMedellin.geojson",
+  "destinos": "sitios únicos por coordenada dentro de cada categoría; sin capacidad ni frecuencia",
+  "archivo_local": "04_Accesibilidad.gpkg",
+  "capas": [
+    "malla_250_urbana",
+    "malla_500_urbana",
+    "malla_1000_urbana",
+    "macrozonas_municipal",
+    "macrozonas_urbano_POT"
+  ]
+}
