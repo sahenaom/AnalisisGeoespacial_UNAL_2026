@@ -1,0 +1,10 @@
+﻿unidad,ventana,x,Wy,I_bivariado,p,p_Holm
+malla_1000,urbano_POT,dens_pob,dens_equipamientos,0.24184002726622986,0.002,0.009000000000000001
+malla_1000,urbano_POT,dens_pob,dens_bus,0.24348446535861984,0.001,0.009000000000000001
+malla_1000,urbano_POT,dens_pob,dens_siniestros,-0.03172086195638083,0.64,0.64
+malla_500,urbano_POT,dens_pob,dens_equipamientos,0.19297701170152193,0.001,0.009000000000000001
+malla_500,urbano_POT,dens_pob,dens_bus,0.22548501227054354,0.001,0.009000000000000001
+malla_500,urbano_POT,dens_pob,dens_siniestros,-0.05946082598060389,0.098,0.29400000000000004
+malla_250,urbano_POT,dens_pob,dens_equipamientos,0.14227056177273925,0.001,0.009000000000000001
+malla_250,urbano_POT,dens_pob,dens_bus,0.16907234259395235,0.001,0.009000000000000001
+malla_250,urbano_POT,dens_pob,dens_siniestros,-0.01895676599500532,0.297,0.594

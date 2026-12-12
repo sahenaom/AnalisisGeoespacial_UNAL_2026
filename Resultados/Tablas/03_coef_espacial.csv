@@ -1,0 +1,13 @@
+﻿modelo,variable,beta
+OLS,const,4.750033009048822
+OLS,log1p_dens_pob,1.1322803667861332
+OLS,pendiente_mediana_pct,-0.6780998555135129
+OLS,log1p_dens_rutas,0.18012259167686984
+SAR,const,4.3250893352577595
+SAR,log1p_dens_pob,1.1525177232268793
+SAR,pendiente_mediana_pct,-0.6484271514972623
+SAR,log1p_dens_rutas,0.14024819220256068
+SEM,const,4.788763309005577
+SEM,log1p_dens_pob,1.0867583183084537
+SEM,pendiente_mediana_pct,-0.7846568785306749
+SEM,log1p_dens_rutas,0.11231023667698914
