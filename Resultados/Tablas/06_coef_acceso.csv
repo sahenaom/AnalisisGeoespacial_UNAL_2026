@@ -1,0 +1,10 @@
+﻿destino,predictor,beta_X_estandarizada_Y_log
+salud,dens_pob,0.0585309417385952
+salud,pendiente_media_pct,0.23259934501237933
+salud,dens_unidades_economicas,-0.16622411403717147
+educacion,dens_pob,-0.12133914072175406
+educacion,pendiente_media_pct,0.15175824253868492
+educacion,dens_unidades_economicas,-0.164310592063549
+bus,dens_pob,0.06400985124942374
+bus,pendiente_media_pct,0.11298280600204985
+bus,dens_unidades_economicas,-0.2666529209314854

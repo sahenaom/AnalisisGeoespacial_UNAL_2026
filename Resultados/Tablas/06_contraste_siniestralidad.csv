@@ -1,0 +1,6 @@
+﻿ambito,x,y,n,n_elegibles,pob2018,rho_spearman
+urbano_500,dens_siniestros,dens_pob,476,476,2263561.0,0.14254302225008805
+urbano_500,dens_siniestros,recta_salud_media_pond,476,476,2263561.0,-0.37539454530572164
+urbano_500,dens_siniestros,recta_educacion_media_pond,476,476,2263561.0,-0.3138418744957994
+urbano_500,dens_siniestros,recta_bus_media_pond,476,476,2263561.0,-0.5053085354135581
+urbano_500,dens_siniestros,recta_estaciones_media_pond,476,476,2263561.0,-0.5006815903121209

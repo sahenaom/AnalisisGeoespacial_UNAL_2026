@@ -1,0 +1,77 @@
+{
+  "pregunta": "Relación espacial entre condiciones territoriales, accesibilidad y movilidad en Medellín",
+  "crs": "EPSG:3116",
+  "malla_principal_m": 500,
+  "sensibilidad_m": [
+    250,
+    500,
+    1000
+  ],
+  "pob": "DANE 2018",
+  "movilidad": "EOD 2025, estimaciones día hábil todos los modos; zona completa",
+  "umbral_pob_valida_pct": 95.0,
+  "umbral_area_comun_macro_pct": 95,
+  "sensibilidad_macro_pct": [
+    90,
+    95,
+    99
+  ],
+  "bloque_cv_m": 2000,
+  "asociaciones": "Spearman descriptivo sin p-valores convencionales; no causalidad",
+  "red": "piloto parcial; no extrapolación",
+  "siniestralidad": "densidad de registros, no riesgo",
+  "insumos": [
+    {
+      "producto": "areas",
+      "archivo": "03_Areas.gpkg",
+      "bytes": 43454464,
+      "modificado_UTC": "2026-12-12T04:45:15.715474844+00:00"
+    },
+    {
+      "producto": "urbano",
+      "archivo": "03_Areas_urbano.gpkg",
+      "bytes": 20807680,
+      "modificado_UTC": "2026-12-12T04:49:55.862683773+00:00"
+    },
+    {
+      "producto": "tipos",
+      "archivo": "03C_Tipologias.gpkg",
+      "bytes": 7454720,
+      "modificado_UTC": "2026-12-12T16:20:29.435031891+00:00"
+    },
+    {
+      "producto": "acceso",
+      "archivo": "04_Accesibilidad.gpkg",
+      "bytes": 15196160,
+      "modificado_UTC": "2026-12-12T16:58:14.721206188+00:00"
+    },
+    {
+      "producto": "movilidad",
+      "archivo": "05_Movilidad.gpkg",
+      "bytes": 5132288,
+      "modificado_UTC": "2026-12-12T17:04:00.112215996+00:00"
+    }
+  ],
+  "capas": [
+    "urbano_250",
+    "urbano_500",
+    "urbano_1000",
+    "macrozonas_EOD"
+  ],
+  "tablas": [
+    "inventario_insumos",
+    "control_mallas",
+    "asociaciones_territorio_acceso",
+    "perfiles_acceso_tipos",
+    "cuadrantes_poblacion_acceso",
+    "modelos_acceso",
+    "coef_acceso",
+    "validacion_bloques",
+    "control_macrozonas",
+    "asociaciones_movilidad",
+    "sensibilidad_escala",
+    "contraste_siniestralidad",
+    "cobertura_piloto_red",
+    "inventario_figuras"
+  ]
+}

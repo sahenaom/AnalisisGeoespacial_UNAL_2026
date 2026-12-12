@@ -1,0 +1,6 @@
+﻿producto,archivo,bytes,modificado_UTC
+areas,03_Areas.gpkg,43454464,2026-12-12T04:45:15.715474844+00:00
+urbano,03_Areas_urbano.gpkg,20807680,2026-12-12T04:49:55.862683773+00:00
+tipos,03C_Tipologias.gpkg,7454720,2026-12-12T16:20:29.435031891+00:00
+acceso,04_Accesibilidad.gpkg,15196160,2026-12-12T16:58:14.721206188+00:00
+movilidad,05_Movilidad.gpkg,5132288,2026-12-12T17:04:00.112215996+00:00

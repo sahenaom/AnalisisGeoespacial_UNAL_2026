@@ -1,0 +1,22 @@
+﻿codigo_od,macrozona_eod,ambito_eod,pct_area_medellin,pct_area_urbano_POT_medellin,pct_area_comun_03_05,dif_geom_03_04,delta_pob_03_04,enlace_ok,elegible_95
+11,Robledo,Medellin_urbano_EOD,100.0,95.40563868627179,100.0,0.0,0.0,True,True
+12,El Poblado,Medellin_urbano_EOD,99.9331232870412,91.56245022611188,99.93312328704117,2.7920006893371725e-18,0.0,True,True
+13,Manrique,Medellin_urbano_EOD,100.00000000000004,93.84712997457619,100.00000000000004,0.0,0.0,True,True
+14,Guayabal,Medellin_urbano_EOD,97.61598448659,97.61598436405598,97.61598448658991,0.0,0.0,True,True
+15,Buenos Aires,Medellin_urbano_EOD,100.0,99.95883048157191,100.0,0.0,0.0,True,True
+16,Belén,Medellin_urbano_EOD,100.0,99.67545004574016,100.0,0.0,0.0,True,True
+17,Aranjuez,Medellin_urbano_EOD,100.0,100.0,100.0,0.0,0.0,True,True
+18,La América,Medellin_urbano_EOD,100.0,99.6863476984153,100.0,0.0,0.0,True,True
+19,La Candelaria,Medellin_urbano_EOD,100.0,100.0,100.0,0.0,0.0,True,True
+20,Villa Hermosa,Medellin_urbano_EOD,100.0,98.29946074279047,100.0,0.0,0.0,True,True
+21,Laureles-Estadio,Medellin_urbano_EOD,100.0,99.99906406072513,100.0,0.0,0.0,True,True
+22,San Javier,Medellin_urbano_EOD,100.0,88.07456453219648,100.0,0.0,0.0,True,True
+30,Castilla,Medellin_urbano_EOD,99.82878570199057,99.82878570199057,99.82878570199055,3.870655163845295e-18,0.0,True,True
+31,Popular,Medellin_urbano_EOD,99.79744940369436,99.663904600311,99.79744940369436,0.0,0.0,True,True
+32,Doce de Octubre,Medellin_urbano_EOD,99.666222510192,99.4488266593312,99.666222510192,0.0,0.0,True,True
+33,Santa Cruz,Medellin_urbano_EOD,99.53588308758664,99.53588308758664,99.53588308758667,0.0,0.0,True,True
+44,Corregimiento San Sebastián de Palmitas,Medellin_corregimientos,99.64611626051254,0.0,99.64611626051249,4.163197563700385e-17,0.0,True,False
+45,Corregimiento San Cristóbal,Medellin_corregimientos,99.68300074816165,10.511672301275718,99.68300074816221,3.78802642122522e-18,0.0,True,False
+46,Corregimiento Altavista,Medellin_corregimientos,99.65213303982587,2.286053025270952,99.65213303982587,6.713818092254009e-18,0.0,True,False
+47,Corregimiento Santa Elena,Medellin_corregimientos,99.771081616773,0.0706373470837083,99.77108161677299,5.2195813138124043e-17,0.0,True,False
+48,Corregimiento San Antonio de Prado,Medellin_corregimientos,99.7222690492002,6.581268993885797,99.72226904920024,3.383825170971593e-18,0.0,True,False
