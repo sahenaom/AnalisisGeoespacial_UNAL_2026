@@ -1,0 +1,21 @@
+﻿variable,referencia,metodo,corte,limite
+dens_pob,urbano_POT_500,Cuantiles positivos,1,7232.0
+dens_pob,urbano_POT_500,Cuantiles positivos,2,14244.0
+dens_pob,urbano_POT_500,Cuantiles positivos,3,23349.343811174793
+dens_pob,urbano_POT_500,Cuantiles positivos,4,32867.93517148172
+dens_equipamientos,urbano_POT_500,Cuantiles positivos,1,16.0
+dens_equipamientos,urbano_POT_500,Cuantiles positivos,2,26.08966621392853
+dens_equipamientos,urbano_POT_500,Cuantiles positivos,3,39.99165923664007
+dens_equipamientos,urbano_POT_500,Cuantiles positivos,4,52.54446383773977
+dens_unidades_economicas,urbano_POT_500,Cuantiles positivos,1,40.0
+dens_unidades_economicas,urbano_POT_500,Cuantiles positivos,2,92.0
+dens_unidades_economicas,urbano_POT_500,Cuantiles positivos,3,130.5981211066317
+dens_unidades_economicas,urbano_POT_500,Cuantiles positivos,4,198.1892982482994
+dens_bus,urbano_POT_500,Cuantiles positivos,1,12.0
+dens_bus,urbano_POT_500,Cuantiles positivos,2,24.0
+dens_bus,urbano_POT_500,Cuantiles positivos,3,40.0
+dens_bus,urbano_POT_500,Cuantiles positivos,4,60.0
+dens_siniestros,urbano_POT_500,Cuantiles positivos,1,48.0
+dens_siniestros,urbano_POT_500,Cuantiles positivos,2,148.0
+dens_siniestros,urbano_POT_500,Cuantiles positivos,3,256.5111611345376
+dens_siniestros,urbano_POT_500,Cuantiles positivos,4,416.0

@@ -1,0 +1,31 @@
+﻿variable,metodo,n_clases_positivas,clases_positivas_ocupadas,GVF_positivos
+dens_pob,Iguales,5,5,0.918253742051702
+dens_pob,Cuantiles,5,5,0.9233265344390921
+dens_pob,Fisher–Jenks,5,5,0.9480435236302392
+dens_pob,Desv. estándar,5,5,0.9354753820575037
+dens_pob,Head/tail,2,2,0.6867734710980797
+dens_pob,Geométricos,5,5,0.6609187146340277
+dens_equipamientos,Iguales,5,5,0.8786505873256343
+dens_equipamientos,Cuantiles,5,5,0.823472208339275
+dens_equipamientos,Fisher–Jenks,5,5,0.929401947990288
+dens_equipamientos,Desv. estándar,5,5,0.894003101586185
+dens_equipamientos,Head/tail,2,2,0.6003540718540692
+dens_equipamientos,Geométricos,5,5,0.8742164471178042
+dens_unidades_economicas,Iguales,5,5,0.9102574736824223
+dens_unidades_economicas,Cuantiles,5,5,0.8840318160327169
+dens_unidades_economicas,Fisher–Jenks,5,5,0.9425145769681034
+dens_unidades_economicas,Desv. estándar,5,5,0.9188194427305469
+dens_unidades_economicas,Head/tail,2,2,0.6273593545540678
+dens_unidades_economicas,Geométricos,5,5,0.8293932728431758
+dens_bus,Iguales,5,5,0.9222512243589844
+dens_bus,Cuantiles,5,5,0.9067051652748469
+dens_bus,Fisher–Jenks,5,5,0.9464623120817841
+dens_bus,Desv. estándar,5,5,0.9287547581801469
+dens_bus,Head/tail,2,2,0.6647901812826669
+dens_bus,Geométricos,5,5,0.8854953366017683
+dens_siniestros,Iguales,5,4,0.7020785121871924
+dens_siniestros,Cuantiles,5,5,0.6656681212222699
+dens_siniestros,Fisher–Jenks,5,5,0.9368148601680482
+dens_siniestros,Desv. estándar,4,4,0.7903067591286338
+dens_siniestros,Head/tail,5,5,0.882600878412374
+dens_siniestros,Geométricos,5,5,0.747624550707654

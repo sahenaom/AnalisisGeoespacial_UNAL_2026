@@ -1,0 +1,108 @@
+﻿variable,metodo,corte,limite
+dens_pob,Iguales,1,13989.086716164325
+dens_pob,Iguales,2,27923.329710072594
+dens_pob,Iguales,3,41857.57270398086
+dens_pob,Iguales,4,55791.815697889135
+dens_pob,Cuantiles,1,7232.0
+dens_pob,Cuantiles,2,14244.0
+dens_pob,Cuantiles,3,23349.343811174793
+dens_pob,Cuantiles,4,32867.93517148172
+dens_pob,Fisher–Jenks,1,9068.0
+dens_pob,Fisher–Jenks,2,19966.95284008369
+dens_pob,Fisher–Jenks,3,31444.0
+dens_pob,Fisher–Jenks,4,44727.41666948454
+dens_pob,Desv. estándar,1,6036.761667490327
+dens_pob,Desv. estándar,2,20864.77024348901
+dens_pob,Desv. estándar,3,35692.77881948769
+dens_pob,Desv. estándar,4,50520.787395486375
+dens_pob,Head/tail,1,20864.77024348901
+dens_pob,Geométricos,1,229.07651193910095
+dens_pob,Geométricos,2,956.8287155489721
+dens_pob,Geométricos,3,3996.573822210473
+dens_pob,Geométricos,4,16693.272324309237
+dens_equipamientos,Iguales,1,35.2
+dens_equipamientos,Iguales,2,66.4
+dens_equipamientos,Iguales,3,97.6
+dens_equipamientos,Iguales,4,128.8
+dens_equipamientos,Cuantiles,1,16.0
+dens_equipamientos,Cuantiles,2,26.08966621392853
+dens_equipamientos,Cuantiles,3,39.99165923664007
+dens_equipamientos,Cuantiles,4,52.54446383773977
+dens_equipamientos,Fisher–Jenks,1,21.87041052679654
+dens_equipamientos,Fisher–Jenks,2,41.97845996337288
+dens_equipamientos,Fisher–Jenks,3,68.0
+dens_equipamientos,Fisher–Jenks,4,108.0
+dens_equipamientos,Desv. estándar,1,11.171749754198693
+dens_equipamientos,Desv. estándar,2,36.36957923472083
+dens_equipamientos,Desv. estándar,3,61.56740871524297
+dens_equipamientos,Desv. estándar,4,86.76523819576511
+dens_equipamientos,Head/tail,1,36.36957923472083
+dens_equipamientos,Geométricos,1,8.365116420730185
+dens_equipamientos,Geométricos,2,17.49379318309245
+dens_equipamientos,Geométricos,3,36.5844041541861
+dens_equipamientos,Geométricos,4,76.50819998320293
+dens_unidades_economicas,Iguales,1,98.37192344060449
+dens_unidades_economicas,Iguales,2,192.74384688120898
+dens_unidades_economicas,Iguales,3,287.11577032181344
+dens_unidades_economicas,Iguales,4,381.48769376241796
+dens_unidades_economicas,Cuantiles,1,40.0
+dens_unidades_economicas,Cuantiles,2,92.0
+dens_unidades_economicas,Cuantiles,3,130.5981211066317
+dens_unidades_economicas,Cuantiles,4,198.1892982482994
+dens_unidades_economicas,Fisher–Jenks,1,68.0
+dens_unidades_economicas,Fisher–Jenks,2,144.0
+dens_unidades_economicas,Fisher–Jenks,3,224.0
+dens_unidades_economicas,Fisher–Jenks,4,316.0
+dens_unidades_economicas,Desv. estándar,1,34.59899003556721
+dens_unidades_economicas,Desv. estándar,2,127.14955283876562
+dens_unidades_economicas,Desv. estándar,3,219.70011564196403
+dens_unidades_economicas,Desv. estándar,4,312.2506784451624
+dens_unidades_economicas,Head/tail,1,127.14955283876562
+dens_unidades_economicas,Geométricos,1,10.402644645678887
+dens_unidades_economicas,Geométricos,2,27.053753906067907
+dens_unidades_economicas,Geométricos,3,70.35764705411792
+dens_unidades_economicas,Geométricos,4,182.9764001025211
+dens_bus,Iguales,1,28.8
+dens_bus,Iguales,2,53.6
+dens_bus,Iguales,3,78.4
+dens_bus,Iguales,4,103.2
+dens_bus,Cuantiles,1,12.0
+dens_bus,Cuantiles,2,24.0
+dens_bus,Cuantiles,3,40.0
+dens_bus,Cuantiles,4,60.0
+dens_bus,Fisher–Jenks,1,18.281240752018135
+dens_bus,Fisher–Jenks,2,36.3510391124015
+dens_bus,Fisher–Jenks,3,56.35166090797924
+dens_bus,Fisher–Jenks,4,84.0
+dens_bus,Desv. estándar,1,11.34432509481239
+dens_bus,Desv. estándar,2,37.50126547986298
+dens_bus,Desv. estándar,3,63.65820586491357
+dens_bus,Desv. estándar,4,89.81514624996416
+dens_bus,Head/tail,1,37.50126547986298
+dens_bus,Geométricos,1,7.999999999999999
+dens_bus,Geométricos,2,15.999999999999993
+dens_bus,Geométricos,3,31.99999999999999
+dens_bus,Geométricos,4,63.999999999999986
+dens_siniestros,Iguales,1,609.6
+dens_siniestros,Iguales,2,1215.2
+dens_siniestros,Iguales,3,1820.8000000000002
+dens_siniestros,Iguales,4,2426.4
+dens_siniestros,Cuantiles,1,48.0
+dens_siniestros,Cuantiles,2,148.0
+dens_siniestros,Cuantiles,3,256.5111611345376
+dens_siniestros,Cuantiles,4,416.0
+dens_siniestros,Fisher–Jenks,1,188.0
+dens_siniestros,Fisher–Jenks,2,420.0
+dens_siniestros,Fisher–Jenks,3,756.0
+dens_siniestros,Fisher–Jenks,4,1260.0
+dens_siniestros,Desv. estándar,1,272.87379019474963
+dens_siniestros,Desv. estándar,2,570.4143215116608
+dens_siniestros,Desv. estándar,3,867.954852828572
+dens_siniestros,Head/tail,1,272.87379019474963
+dens_siniestros,Head/tail,2,541.0823050130226
+dens_siniestros,Head/tail,3,863.3207547169811
+dens_siniestros,Head/tail,4,1245.111111111111
+dens_siniestros,Geométricos,1,15.065856705618138
+dens_siniestros,Geométricos,2,56.745009568554735
+dens_siniestros,Geométricos,3,213.728045729694
+dens_siniestros,Geométricos,4,804.9990277338428
