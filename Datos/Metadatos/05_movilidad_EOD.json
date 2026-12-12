@@ -1,0 +1,29 @@
+{
+  "fuente": "Matriz_OD_2025_AMVA.xlsx",
+  "hojas": [
+    "Validación",
+    "Matriz OD",
+    "Pares OD",
+    "Macrozonas"
+  ],
+  "unidad": "Viajes estimados en día hábil; se preservan decimales originales. No son conteos de encuestados.",
+  "alcance": "Todos los modos combinados. Incluye código 67, Sin especificar. No es una matriz calibrada de asignación ni contiene rutas.",
+  "ausencias": "1.363 combinaciones sin registro se conservan vacías. No implica ausencia real de viajes ni certeza de cero.",
+  "catalogo": "Informe_Movilidad_AMVA_2026-10-01.xlsx · Macrozonas OD. Correspondencia única por totales de origen y destino redondeados, no catálogo oficial de IDs.",
+  "fuente_primaria": "https://eod2025.metropol.gov.co/api/api/indicadores/15/agregado?tema=Edad",
+  "geometria": "Macrozonas_EOD_geometria_completa.gpkg",
+  "crs": "EPSG:3116",
+  "clave": "codigo_od",
+  "sin_geometria": [
+    67
+  ],
+  "ambito_principal": "16 macrozonas urbanas EOD; no equivalentes al recorte POT",
+  "no_desagregacion": true,
+  "flujos": "suma de pares publicados; líneas rectas no rutas",
+  "limitaciones": "No hay tamaño muestral por par ni error de estimación. No se infieren modos ni horas. No se imputan pares.",
+  "capas": [
+    "macrozonas_AMVA",
+    "macrozonas_Medellin",
+    "macrozonas_urbanas_EOD"
+  ]
+}

@@ -1,0 +1,67 @@
+﻿codigo_od,name,macrozona_eod,ambito_eod,pct_area_medellin,pct_area_urbano_POT_medellin
+1,Itagüí - Comuna 06,Comuna 06,resto_AMVA,0.3208253860491193,0.320823338660313
+2,Itagüí - Comuna 05,Comuna 05,resto_AMVA,0.0,0.0
+3,Itagüí - Comuna 04,Comuna 04,resto_AMVA,0.27146240831578256,0.2714623356566607
+4,Itagüí - Comuna 03,Comuna 03,resto_AMVA,0.0,0.0
+5,Bello - Comuna 05,Comuna 05,resto_AMVA,0.0,0.0
+6,Bello - Comuna 06,Comuna 06,resto_AMVA,0.0,0.0
+7,Itagüí - Comuna 02,Comuna 02,resto_AMVA,0.0,0.0
+8,Bello - Comuna 03,Comuna 03,resto_AMVA,0.0,0.0
+9,Bello - Comuna 07,Comuna 07,resto_AMVA,0.0,0.0
+10,Bello - Comuna 04,Comuna 04,resto_AMVA,0.0,0.0
+11,Medellín - Robledo,Robledo,Medellin_urbano_EOD,100.0,95.40563868627179
+12,Medellín - El Poblado,El Poblado,Medellin_urbano_EOD,99.9331232870412,91.56245022611188
+13,Medellín - Manrique,Manrique,Medellin_urbano_EOD,100.00000000000004,93.84712997457619
+14,Medellín - Guayabal,Guayabal,Medellin_urbano_EOD,97.61598448659,97.61598436405598
+15,Medellín - Buenos Aires,Buenos Aires,Medellin_urbano_EOD,100.0,99.95883048157191
+16,Medellín - Belén,Belén,Medellin_urbano_EOD,100.0,99.67545004574016
+17,Medellín - Aranjuez,Aranjuez,Medellin_urbano_EOD,100.0,100.0
+18,Medellín - La América,La América,Medellin_urbano_EOD,100.0,99.6863476984153
+19,Medellín - La Candelaria,La Candelaria,Medellin_urbano_EOD,100.0,100.0
+20,Medellín - Villa Hermosa,Villa Hermosa,Medellin_urbano_EOD,100.0,98.29946074279047
+21,Medellín - Laureles-Estadio,Laureles-Estadio,Medellin_urbano_EOD,100.0,99.99906406072513
+22,Medellín - San Javier,San Javier,Medellin_urbano_EOD,100.0,88.07456453219648
+23,Itagüí - Comuna 01,Comuna 01,resto_AMVA,0.0,0.0
+24,Caldas - Urbana Caldas,Urbana Caldas,resto_AMVA,0.0,0.0
+25,La Estrella - Urbana La Estrella,Urbana La Estrella,resto_AMVA,0.010462962222451059,0.010462962222451059
+26,Barbosa - Urbana Barbosa,Urbana Barbosa,resto_AMVA,0.0,0.0
+27,Girardota - Urbana Girardota,Urbana Girardota,resto_AMVA,0.0,0.0
+28,Bello - Comuna 02,Comuna 02,resto_AMVA,0.11596472544929469,0.11596472544929469
+29,Bello - Comuna 10,Comuna 10,resto_AMVA,0.0,0.0
+30,Medellín - Castilla,Castilla,Medellin_urbano_EOD,99.82878570199057,99.82878570199057
+31,Medellín - Popular,Popular,Medellin_urbano_EOD,99.79744940369436,99.663904600311
+32,Medellín - Doce de Octubre,Doce de Octubre,Medellin_urbano_EOD,99.666222510192,99.4488266593312
+33,Medellín - Santa Cruz,Santa Cruz,Medellin_urbano_EOD,99.53588308758664,99.53588308758664
+34,Bello - Comuna 11,Comuna 11,resto_AMVA,0.07637861046829317,0.07637861046829317
+35,Copacabana - Urbana Copacabana,Urbana Copacabana,resto_AMVA,0.0,0.0
+36,Bello - Comuna 08,Comuna 08,resto_AMVA,0.0,0.0
+37,Bello - Comuna 09,Comuna 09,resto_AMVA,0.0,0.0
+38,Bello - Comuna 01,Comuna 01,resto_AMVA,0.0,0.0
+39,Bello - Comuna 12,Comuna 12,resto_AMVA,3.460546619971008,0.0013811576511301743
+40,Bello - Rural Bello,Rural Bello,resto_AMVA,0.0017370449157502273,0.0017370449157502273
+41,Barbosa - Rural Barbosa,Rural Barbosa,resto_AMVA,0.0,0.0
+42,Copacabana - Rural Copacabana,Rural Copacabana,resto_AMVA,0.2956540002790781,0.0
+43,Girardota - Rural Girardota,Rural Girardota,resto_AMVA,0.0,0.0
+44,Medellín - Corregimiento San Sebastián de Palmitas,Corregimiento San Sebastián de Palmitas,Medellin_corregimientos,99.64611626051254,0.0
+45,Medellín - Corregimiento San Cristóbal,Corregimiento San Cristóbal,Medellin_corregimientos,99.68300074816165,10.511672301275718
+46,Medellín - Corregimiento Altavista,Corregimiento Altavista,Medellin_corregimientos,99.65213303982587,2.286053025270952
+47,Medellín - Corregimiento Santa Elena,Corregimiento Santa Elena,Medellin_corregimientos,99.771081616773,0.0706373470837083
+48,Medellín - Corregimiento San Antonio de Prado,Corregimiento San Antonio de Prado,Medellin_corregimientos,99.7222690492002,6.581268993885797
+49,Itagüí - Rural Itagüí,Rural Itagüí,resto_AMVA,0.42696903610633136,0.03233980189420115
+50,La Estrella - Rural La Estrella,Rural La Estrella,resto_AMVA,0.0,0.0
+51,Envigado - Zona 01,Zona 01,resto_AMVA,0.012610082606200591,0.012610082606200591
+52,Envigado - Zona 08,Zona 08,resto_AMVA,0.0,0.0
+53,Envigado - Zona 07,Zona 07,resto_AMVA,0.0,0.0
+54,Envigado - Zona 06,Zona 06,resto_AMVA,0.0,0.0
+55,Envigado - Zona 05,Zona 05,resto_AMVA,0.0,0.0
+56,Envigado - Zona 03,Zona 03,resto_AMVA,0.0,0.0
+57,Envigado - Zona 09,Zona 09,resto_AMVA,0.0,0.0
+58,Envigado - Zona 02,Zona 02,resto_AMVA,0.03505251873634777,0.03505251873634777
+59,Envigado - Zona 04,Zona 04,resto_AMVA,0.36085488338307947,0.3025381438438915
+60,Envigado - Rural 03,Rural 03,resto_AMVA,0.0,0.0
+61,Envigado - Rural 01,Rural 01,resto_AMVA,0.0,0.0
+62,Envigado - Rural 02,Rural 02,resto_AMVA,0.0,0.0
+63,Envigado - Rural 04,Rural 04,resto_AMVA,0.14100462362351854,0.0
+64,Sabaneta - Urbana Sabaneta,Urbana Sabaneta,resto_AMVA,0.0,0.0
+65,Sabaneta - Rural Sabaneta,Rural Sabaneta,resto_AMVA,0.0,0.0
+66,Caldas - Rural Caldas,Rural Caldas,resto_AMVA,0.0,0.0

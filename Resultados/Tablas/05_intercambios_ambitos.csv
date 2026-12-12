@@ -1,0 +1,17 @@
+﻿ambito_origen,ambito_destino,viajes_publicados,pares_publicados,pares_posibles,pares_no_publicados,pct_total_publicado
+Medellin_urbano_EOD,Medellin_urbano_EOD,3478802.787695518,253,256,3,53.60003915666374
+Medellin_urbano_EOD,Medellin_corregimientos,53645.474835160865,77,80,3,0.8265485936462665
+Medellin_urbano_EOD,resto_AMVA,528067.8286262198,569,720,151,8.136263542116353
+Medellin_urbano_EOD,sin_especificar,70301.234914569,16,16,0,1.0831740613496719
+Medellin_corregimientos,Medellin_urbano_EOD,53433.36985233747,77,80,3,0.8232805626371881
+Medellin_corregimientos,Medellin_corregimientos,49277.90028726532,23,25,2,0.7592547051812849
+Medellin_corregimientos,resto_AMVA,24514.846892769467,123,225,102,0.37771521801110713
+Medellin_corregimientos,sin_especificar,9003.421033982977,5,5,0,0.1387212065232068
+resto_AMVA,Medellin_urbano_EOD,512350.70319059346,570,720,150,7.894100191621331
+resto_AMVA,Medellin_corregimientos,24684.149665759134,125,225,100,0.3803237692327156
+resto_AMVA,resto_AMVA,1619068.4122703408,1185,2025,840,24.945975840296256
+resto_AMVA,sin_especificar,17252.258955354628,41,45,4,0.2658160901844278
+sin_especificar,Medellin_urbano_EOD,25349.77652498026,15,16,1,0.3905794887705321
+sin_especificar,Medellin_corregimientos,8952.647965464388,5,5,0,0.13793891484794255
+sin_especificar,resto_AMVA,14281.815149937245,41,45,4,0.2200486483374264
+sin_especificar,sin_especificar,1312.3391378364292,1,1,0,0.02022001058055136
