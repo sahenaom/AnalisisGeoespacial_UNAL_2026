@@ -1,0 +1,8 @@
+{
+  "servicio": "https://srvansvargweb.ansv.gov.co/server/rest/services/Hosted/Siniestros_ML_2016_2026/FeatureServer/0",
+  "filtro": "divipola = 5001 AND gravedad = 'Fallecido' AND fechahecho >= DATE '2025-01-01' AND fechahecho < DATE '2026-01-01'",
+  "fecha_utc": "2026-12-12T02:45:09.860322+00:00",
+  "registros": 132,
+  "sha256": "9ec9955ebf78dc65487a281c0e5dd3b8382565b1c83e4039ff31edfe2ea9e82b",
+  "alcance": "Registros de víctimas fatales ANSV; no censo municipal completo."
+}

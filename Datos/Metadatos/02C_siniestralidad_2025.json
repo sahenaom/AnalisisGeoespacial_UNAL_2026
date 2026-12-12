@@ -1,0 +1,9 @@
+{
+  "servicio": "https://www.medellin.gov.co/servidormapas/rest/services/transporte/VM_Accidentes/MapServer/0",
+  "filtro": "anio = 2025",
+  "fecha_utc": "2026-12-12T02:44:49.560080+00:00",
+  "registros": 30219,
+  "crs": "EPSG:4326",
+  "sha256": "7731998f7711a075d72e6e459a3769957865db6c2930c7d6b1ab48c0c1005ef2",
+  "alcance": "Heridos o solo daños; no mortalidad. Coordenadas de precisión variable."
+}
