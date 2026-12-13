@@ -1,0 +1,2 @@
+﻿destino,modelo,coeficiente,vecinos,criterio,mediana_ancho_m
+bus,GWR,comun,96,CV espacial,3184.290586977657
