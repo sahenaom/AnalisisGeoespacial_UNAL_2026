@@ -1,0 +1,5 @@
+﻿producto,estado,detalle
+GEE,bloqueado,ModuleNotFoundError: No module named 'ee'
+Sentinel-2,omitido,Sin conexión GEE
+Dynamic World,omitido,Sin conexión GEE
+Landsat 8/9,omitido,Sin conexión GEE

@@ -1,0 +1,52 @@
+{
+  "fecha_utc": "2026-12-13T03:25:49.296261+00:00",
+  "estado": "sin_resultados",
+  "productos_ok": [],
+  "detalle": [
+    {
+      "producto": "GEE",
+      "estado": "bloqueado",
+      "detalle": "ModuleNotFoundError: No module named 'ee'"
+    },
+    {
+      "producto": "Sentinel-2",
+      "estado": "omitido",
+      "detalle": "Sin conexión GEE"
+    },
+    {
+      "producto": "Dynamic World",
+      "estado": "omitido",
+      "detalle": "Sin conexión GEE"
+    },
+    {
+      "producto": "Landsat 8/9",
+      "estado": "omitido",
+      "detalle": "Sin conexión GEE"
+    }
+  ],
+  "periodo": [
+    "2025-01-01",
+    "2026-01-01"
+  ],
+  "fin_exclusivo": true,
+  "crs": "EPSG:3116",
+  "malla_m": 500,
+  "min_observaciones": 3,
+  "min_cobertura": 0.7,
+  "insumo": "Datos\\Procesados\\06_Integracion.gpkg",
+  "insumo_sha256": "86e6638d8d148cf669423951ad1d39b046b0b5c17c80e4eae22099e2fc46b3db",
+  "colecciones": [
+    "COPERNICUS/S2_SR_HARMONIZED",
+    "GOOGLE/DYNAMICWORLD/V1",
+    "LANDSAT/LC08/C02/T1_L2",
+    "LANDSAT/LC09/C02/T1_L2"
+  ],
+  "escenas": [],
+  "escalas_m": {
+    "Sentinel-2": 20,
+    "Dynamic World": 20,
+    "Landsat 8/9": 30
+  },
+  "asociaciones": "Spearman descriptivo en celdas elegibles; no causalidad",
+  "figuras": []
+}
