@@ -1,0 +1,40 @@
+{
+  "crs": "EPSG:3116",
+  "ambito": "POT urbano",
+  "poblacion": "DANE 2018; punto representativo de manzana",
+  "min_area_km2_comun": 0.0625,
+  "umbral_cobertura_pct": 95.0,
+  "umbral_pendiente": 0.5,
+  "permutaciones": 999,
+  "semilla": 2026,
+  "KNN_k": 4,
+  "local": "Permutación global de etiquetas, BH por mapa/estadístico",
+  "global": "BH por soporte y vecindad",
+  "asignacion": "interior prioritario y código; mallas por ix/iy; sin imputación",
+  "movilidad": "No se asignan viajes EOD a barrios",
+  "capas": [
+    "barrios",
+    "comunas",
+    "malla_250",
+    "malla_500",
+    "malla_1000",
+    "macrozonas"
+  ],
+  "tablas": [
+    "inventario_insumos",
+    "control_geometria",
+    "control_asignacion",
+    "resumen_soportes",
+    "asociaciones_MAUP",
+    "moran_global",
+    "resumen_local",
+    "detalle_local",
+    "inventario_figuras",
+    "indicadores_barrios",
+    "indicadores_comunas",
+    "indicadores_malla_250",
+    "indicadores_malla_500",
+    "indicadores_malla_1000",
+    "indicadores_macrozonas"
+  ]
+}

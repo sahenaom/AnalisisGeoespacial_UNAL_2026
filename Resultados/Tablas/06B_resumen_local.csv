@@ -1,0 +1,7 @@
+﻿unidad,destino,n_evaluado,islas,HH,LL,HL,LH,hot,cold
+barrios,salud,273,0,8,0,0,0,12,0
+barrios,educacion,273,0,0,0,0,0,11,0
+barrios,bus,273,0,0,0,0,0,0,0
+malla_500,salud,476,0,25,0,0,0,31,0
+malla_500,educacion,476,0,12,0,0,0,20,0
+malla_500,bus,476,0,19,0,0,0,19,0
