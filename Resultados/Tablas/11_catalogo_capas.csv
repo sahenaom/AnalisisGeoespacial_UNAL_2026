@@ -1,0 +1,13 @@
+﻿table_name,data_type,srs_id
+catalogo_notebooks,attributes,
+catalogo_productos,attributes,
+macrozonas_EOD,features,3116.0
+sintesis_barrios,features,3116.0
+sintesis_comunas,features,3116.0
+sintesis_macrozonas,features,3116.0
+sintesis_malla_1000,features,3116.0
+sintesis_malla_250,features,3116.0
+sintesis_malla_500,features,3116.0
+urbano_1000,features,3116.0
+urbano_250,features,3116.0
+urbano_500,features,3116.0

@@ -1,0 +1,17 @@
+﻿modulo,archivo,celdas_codigo,ejecutadas,errores,estado
+00,Notebooks/00_Adquisicion_datos.ipynb,7,7,0,ejecucion_guardada_no_validada
+01,Notebooks/01_Caracterizacion_territorial.ipynb,40,40,0,ejecucion_guardada_no_validada
+02,Notebooks/02_Analisis_puntos.ipynb,35,35,0,ejecucion_guardada_no_validada
+02B,Notebooks/02B_Transporte_publico_colectivo.ipynb,23,23,0,ejecucion_guardada_no_validada
+02C,Notebooks/02C_Modelos_estadisticos.ipynb,30,30,0,ejecucion_guardada_no_validada
+03,Notebooks/03_Analisis_areas.ipynb,35,35,0,ejecucion_guardada_no_validada
+03B,Notebooks/03B_Cartografia_tematica.ipynb,14,14,0,ejecucion_guardada_no_validada
+03C,Notebooks/03C_Clustering_regionalizacion.ipynb,16,16,0,ejecucion_guardada_no_validada
+04,Notebooks/04_Accesibilidad_redes.ipynb,15,15,0,ejecucion_guardada_no_validada
+05,Notebooks/05_Analisis_movilidad.ipynb,11,11,0,ejecucion_guardada_no_validada
+06,Notebooks/06_Integracion_territorial.ipynb,11,11,0,ejecucion_guardada_no_validada
+06B,Notebooks/06B_Analisis_barrial_MAUP.ipynb,9,9,0,ejecucion_guardada_no_validada
+07,Notebooks/07_Heterogeneidad_espacial.ipynb,8,8,0,ejecucion_guardada_no_validada
+08,Notebooks/08_Modelos_espaciales_avanzados.ipynb,9,9,0,ejecucion_guardada_no_validada
+09,Notebooks/09_Geoestadistica.ipynb,7,7,0,ejecucion_guardada_no_validada
+10,Notebooks/10_Sensores_remotos_GEE.ipynb,12,12,0,ejecucion_guardada_no_validada

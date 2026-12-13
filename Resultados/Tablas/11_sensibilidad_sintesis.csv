@@ -1,0 +1,289 @@
+﻿soporte,criterio,umbral_pct,clase,n_unidades,pob_residente,pct_pob_total
+malla_250,comun,70,0 de 4,640,963166.0,42.22745407514578
+malla_250,comun,70,1 de 4,578,850013.0,37.26656144504362
+malla_250,comun,70,2 de 4,142,161723.0,7.090315226445702
+malla_250,comun,70,3 de 4,7,14150.0,0.6203691525275111
+malla_250,comun,70,4 de 4,0,0.0,0.0
+malla_250,comun,70,Indeterminada,0,0.0,0.0
+malla_250,comun,70,No elegible,299,291848.0,12.79530010083739
+malla_250,comun,70,Sin población,360,0.0,0.0
+malla_250,comun,80,0 de 4,624,939335.0,41.1826472006664
+malla_250,comun,80,1 de 4,584,858412.0,37.63479328335306
+malla_250,comun,80,2 de 4,152,177155.0,7.766890262615634
+malla_250,comun,80,3 de 4,7,14150.0,0.6203691525275111
+malla_250,comun,80,4 de 4,0,0.0,0.0
+malla_250,comun,80,Indeterminada,0,0.0,0.0
+malla_250,comun,80,No elegible,299,291848.0,12.79530010083739
+malla_250,comun,80,Sin población,360,0.0,0.0
+malla_250,comun,90,0 de 4,601,892482.0,39.12850190714192
+malla_250,comun,90,1 de 4,601,893301.0,39.164408786005524
+malla_250,comun,90,2 de 4,157,187944.0,8.239905300539261
+malla_250,comun,90,3 de 4,8,15325.0,0.6718839054759086
+malla_250,comun,90,4 de 4,0,0.0,0.0
+malla_250,comun,90,Indeterminada,0,0.0,0.0
+malla_250,comun,90,No elegible,299,291848.0,12.79530010083739
+malla_250,comun,90,Sin población,360,0.0,0.0
+malla_250,sin_min_area,70,0 de 4,684,1020775.0,44.75316760927704
+malla_250,sin_min_area,70,1 de 4,720,998064.0,43.75746415888465
+malla_250,sin_min_area,70,2 de 4,233,230742.0,10.116269893463107
+malla_250,sin_min_area,70,3 de 4,29,31319.0,1.3730983383752027
+malla_250,sin_min_area,70,4 de 4,0,0.0,0.0
+malla_250,sin_min_area,70,Indeterminada,0,0.0,0.0
+malla_250,sin_min_area,70,No elegible,0,0.0,0.0
+malla_250,sin_min_area,70,Sin población,360,0.0,0.0
+malla_250,sin_min_area,80,0 de 4,666,991497.0,43.469551492831776
+malla_250,sin_min_area,80,1 de 4,727,1011251.0,44.33561313516594
+malla_250,sin_min_area,80,2 de 4,244,246833.0,10.821737033627077
+malla_250,sin_min_area,80,3 de 4,29,31319.0,1.3730983383752027
+malla_250,sin_min_area,80,4 de 4,0,0.0,0.0
+malla_250,sin_min_area,80,Indeterminada,0,0.0,0.0
+malla_250,sin_min_area,80,No elegible,0,0.0,0.0
+malla_250,sin_min_area,80,Sin población,360,0.0,0.0
+malla_250,sin_min_area,90,0 de 4,643,944644.0,41.41540619930729
+malla_250,sin_min_area,90,1 de 4,737,1038027.0,45.50953570958832
+malla_250,sin_min_area,90,2 de 4,255,264837.0,11.611074575825333
+malla_250,sin_min_area,90,3 de 4,31,33392.0,1.4639835152790566
+malla_250,sin_min_area,90,4 de 4,0,0.0,0.0
+malla_250,sin_min_area,90,Indeterminada,0,0.0,0.0
+malla_250,sin_min_area,90,No elegible,0,0.0,0.0
+malla_250,sin_min_area,90,Sin población,360,0.0,0.0
+malla_500,comun,70,0 de 4,178,960253.0,42.099741330176684
+malla_500,comun,70,1 de 4,215,1039430.0,45.57104651672585
+malla_500,comun,70,2 de 4,75,234909.0,10.298960936472445
+malla_500,comun,70,3 de 4,8,28969.0,1.2700688324784077
+malla_500,comun,70,4 de 4,0,0.0,0.0
+malla_500,comun,70,Indeterminada,0,0.0,0.0
+malla_500,comun,70,No elegible,37,17339.0,0.7601823841466088
+malla_500,comun,70,Sin población,50,0.0,0.0
+malla_500,comun,80,0 de 4,165,872466.0,38.250953570958835
+malla_500,comun,80,1 de 4,219,1085223.0,47.57871892673945
+malla_500,comun,80,2 de 4,81,265567.0,11.643079486167741
+malla_500,comun,80,3 de 4,11,40305.0,1.7670656319873734
+malla_500,comun,80,4 de 4,0,0.0,0.0
+malla_500,comun,80,Indeterminada,0,0.0,0.0
+malla_500,comun,80,No elegible,37,17339.0,0.7601823841466088
+malla_500,comun,80,Sin población,50,0.0,0.0
+malla_500,comun,90,0 de 4,154,812132.0,35.605769652330224
+malla_500,comun,90,1 de 4,216,1090565.0,47.81292472269718
+malla_500,comun,90,2 de 4,95,320559.0,14.054057608838617
+malla_500,comun,90,3 de 4,11,40305.0,1.7670656319873734
+malla_500,comun,90,4 de 4,0,0.0,0.0
+malla_500,comun,90,Indeterminada,0,0.0,0.0
+malla_500,comun,90,No elegible,37,17339.0,0.7601823841466088
+malla_500,comun,90,Sin población,50,0.0,0.0
+malla_500,sin_min_area,70,0 de 4,180,962415.0,42.194528475601736
+malla_500,sin_min_area,70,1 de 4,232,1046172.0,45.86663159279232
+malla_500,sin_min_area,70,2 de 4,87,240133.0,10.527993335963874
+malla_500,sin_min_area,70,3 de 4,14,32180.0,1.410846595642071
+malla_500,sin_min_area,70,4 de 4,0,0.0,0.0
+malla_500,sin_min_area,70,Indeterminada,0,0.0,0.0
+malla_500,sin_min_area,70,No elegible,0,0.0,0.0
+malla_500,sin_min_area,70,Sin población,50,0.0,0.0
+malla_500,sin_min_area,80,0 de 4,167,874628.0,38.34574071638389
+malla_500,sin_min_area,80,1 de 4,236,1091965.0,47.87430400280591
+malla_500,sin_min_area,80,2 de 4,93,270791.0,11.87211188565917
+malla_500,sin_min_area,80,3 de 4,17,43516.0,1.907843395151037
+malla_500,sin_min_area,80,4 de 4,0,0.0,0.0
+malla_500,sin_min_area,80,Indeterminada,0,0.0,0.0
+malla_500,sin_min_area,80,No elegible,0,0.0,0.0
+malla_500,sin_min_area,80,Sin población,50,0.0,0.0
+malla_500,sin_min_area,90,0 de 4,156,814294.0,35.70055679775527
+malla_500,sin_min_area,90,1 de 4,233,1097307.0,48.10850979876365
+malla_500,sin_min_area,90,2 de 4,106,324885.0,14.243719584374588
+malla_500,sin_min_area,90,3 de 4,18,44414.0,1.9472138191064932
+malla_500,sin_min_area,90,4 de 4,0,0.0,0.0
+malla_500,sin_min_area,90,Indeterminada,0,0.0,0.0
+malla_500,sin_min_area,90,No elegible,0,0.0,0.0
+malla_500,sin_min_area,90,Sin población,50,0.0,0.0
+malla_1000,comun,70,0 de 4,40,837482.0,36.71717304572756
+malla_1000,comun,70,1 de 4,69,1158515.0,50.79201192511728
+malla_1000,comun,70,2 de 4,30,250170.0,10.968038932000526
+malla_1000,comun,70,3 de 4,6,31748.0,1.3919067034942347
+malla_1000,comun,70,4 de 4,0,0.0,0.0
+malla_1000,comun,70,Indeterminada,0,0.0,0.0
+malla_1000,comun,70,No elegible,8,2985.0,0.1308693936603972
+malla_1000,comun,70,Sin población,13,0.0,0.0
+malla_1000,comun,80,0 de 4,35,733980.0,32.17940286728923
+malla_1000,comun,80,1 de 4,72,1199195.0,52.575518435705206
+malla_1000,comun,80,2 de 4,30,300580.0,13.178131439344119
+malla_1000,comun,80,3 de 4,8,44160.0,1.9360778640010523
+malla_1000,comun,80,4 de 4,0,0.0,0.0
+malla_1000,comun,80,Indeterminada,0,0.0,0.0
+malla_1000,comun,80,No elegible,8,2985.0,0.1308693936603972
+malla_1000,comun,80,Sin población,13,0.0,0.0
+malla_1000,comun,90,0 de 4,27,557921.0,24.460563812530143
+malla_1000,comun,90,1 de 4,72,1272853.0,55.804857731597174
+malla_1000,comun,90,2 de 4,38,402981.0,17.667631198211232
+malla_1000,comun,90,3 de 4,8,44160.0,1.9360778640010523
+malla_1000,comun,90,4 de 4,0,0.0,0.0
+malla_1000,comun,90,Indeterminada,0,0.0,0.0
+malla_1000,comun,90,No elegible,8,2985.0,0.1308693936603972
+malla_1000,comun,90,Sin población,13,0.0,0.0
+malla_1000,sin_min_area,70,0 de 4,40,837482.0,36.71717304572756
+malla_1000,sin_min_area,70,1 de 4,73,1159066.0,50.81616905607436
+malla_1000,sin_min_area,70,2 de 4,32,250945.0,11.002016747775
+malla_1000,sin_min_area,70,3 de 4,8,33407.0,1.4646411504230785
+malla_1000,sin_min_area,70,4 de 4,0,0.0,0.0
+malla_1000,sin_min_area,70,Indeterminada,0,0.0,0.0
+malla_1000,sin_min_area,70,No elegible,0,0.0,0.0
+malla_1000,sin_min_area,70,Sin población,13,0.0,0.0
+malla_1000,sin_min_area,80,0 de 4,35,733980.0,32.17940286728923
+malla_1000,sin_min_area,80,1 de 4,76,1199746.0,52.599675566662285
+malla_1000,sin_min_area,80,2 de 4,32,301355.0,13.212109255118593
+malla_1000,sin_min_area,80,3 de 4,10,45819.0,2.008812310929896
+malla_1000,sin_min_area,80,4 de 4,0,0.0,0.0
+malla_1000,sin_min_area,80,Indeterminada,0,0.0,0.0
+malla_1000,sin_min_area,80,No elegible,0,0.0,0.0
+malla_1000,sin_min_area,80,Sin población,13,0.0,0.0
+malla_1000,sin_min_area,90,0 de 4,27,557921.0,24.460563812530143
+malla_1000,sin_min_area,90,1 de 4,76,1273404.0,55.82901486255425
+malla_1000,sin_min_area,90,2 de 4,40,403756.0,17.701609013985706
+malla_1000,sin_min_area,90,3 de 4,10,45819.0,2.008812310929896
+malla_1000,sin_min_area,90,4 de 4,0,0.0,0.0
+malla_1000,sin_min_area,90,Indeterminada,0,0.0,0.0
+malla_1000,sin_min_area,90,No elegible,0,0.0,0.0
+malla_1000,sin_min_area,90,Sin población,13,0.0,0.0
+barrios,comun,70,0 de 4,125,911455.0,39.960322679644
+barrios,comun,70,1 de 4,115,1068084.0,46.827305011179796
+barrios,comun,70,2 de 4,31,282301.0,12.376737252838792
+barrios,comun,70,3 de 4,2,16442.0,0.7208558025340874
+barrios,comun,70,4 de 4,0,0.0,0.0
+barrios,comun,70,Indeterminada,0,0.0,0.0
+barrios,comun,70,No elegible,4,2618.0,0.11477925380332325
+barrios,comun,70,Sin población,23,0.0,0.0
+barrios,comun,80,0 de 4,113,817591.0,35.84510500241133
+barrios,comun,80,1 de 4,119,1090296.0,47.801131132447715
+barrios,comun,80,2 de 4,39,353953.0,15.518128808803542
+barrios,comun,80,3 de 4,2,16442.0,0.7208558025340874
+barrios,comun,80,4 de 4,0,0.0,0.0
+barrios,comun,80,Indeterminada,0,0.0,0.0
+barrios,comun,80,No elegible,4,2618.0,0.11477925380332325
+barrios,comun,80,Sin población,23,0.0,0.0
+barrios,comun,90,0 de 4,97,669438.0,29.34973036959095
+barrios,comun,90,1 de 4,125,1107209.0,48.5426366785041
+barrios,comun,90,2 de 4,45,379389.0,16.63330264369328
+barrios,comun,90,3 de 4,6,122246.0,5.359551054408348
+barrios,comun,90,4 de 4,0,0.0,0.0
+barrios,comun,90,Indeterminada,0,0.0,0.0
+barrios,comun,90,No elegible,4,2618.0,0.11477925380332325
+barrios,comun,90,Sin población,23,0.0,0.0
+barrios,sin_min_area,70,0 de 4,125,911455.0,39.960322679644
+barrios,sin_min_area,70,1 de 4,117,1070545.0,46.935201017142354
+barrios,sin_min_area,70,2 de 4,31,282301.0,12.376737252838792
+barrios,sin_min_area,70,3 de 4,4,16599.0,0.727739050374852
+barrios,sin_min_area,70,4 de 4,0,0.0,0.0
+barrios,sin_min_area,70,Indeterminada,0,0.0,0.0
+barrios,sin_min_area,70,No elegible,0,0.0,0.0
+barrios,sin_min_area,70,Sin población,23,0.0,0.0
+barrios,sin_min_area,80,0 de 4,113,817591.0,35.84510500241133
+barrios,sin_min_area,80,1 de 4,121,1092757.0,47.90902713841027
+barrios,sin_min_area,80,2 de 4,39,353953.0,15.518128808803542
+barrios,sin_min_area,80,3 de 4,4,16599.0,0.727739050374852
+barrios,sin_min_area,80,4 de 4,0,0.0,0.0
+barrios,sin_min_area,80,Indeterminada,0,0.0,0.0
+barrios,sin_min_area,80,No elegible,0,0.0,0.0
+barrios,sin_min_area,80,Sin población,23,0.0,0.0
+barrios,sin_min_area,90,0 de 4,97,669438.0,29.34973036959095
+barrios,sin_min_area,90,1 de 4,126,1107753.0,48.566486913060636
+barrios,sin_min_area,90,2 de 4,46,381306.0,16.717348415099302
+barrios,sin_min_area,90,3 de 4,8,122403.0,5.366434302249112
+barrios,sin_min_area,90,4 de 4,0,0.0,0.0
+barrios,sin_min_area,90,Indeterminada,0,0.0,0.0
+barrios,sin_min_area,90,No elegible,0,0.0,0.0
+barrios,sin_min_area,90,Sin población,23,0.0,0.0
+comunas,comun,70,0 de 4,5,604894.0,26.519970187206805
+comunas,comun,70,1 de 4,11,1314698.0,57.63944057170415
+comunas,comun,70,2 de 4,4,344104.0,15.086325573238634
+comunas,comun,70,3 de 4,1,17204.0,0.7542636678504099
+comunas,comun,70,4 de 4,0,0.0,0.0
+comunas,comun,70,Indeterminada,0,0.0,0.0
+comunas,comun,70,No elegible,0,0.0,0.0
+comunas,comun,70,Sin población,1,0.0,0.0
+comunas,comun,80,0 de 4,4,454247.0,19.91525275110702
+comunas,comun,80,1 de 4,11,1269362.0,55.65180411241177
+comunas,comun,80,2 de 4,5,540087.0,23.678679468630804
+comunas,comun,80,3 de 4,1,17204.0,0.7542636678504099
+comunas,comun,80,4 de 4,0,0.0,0.0
+comunas,comun,80,Indeterminada,0,0.0,0.0
+comunas,comun,80,No elegible,0,0.0,0.0
+comunas,comun,80,Sin población,1,0.0,0.0
+comunas,comun,90,0 de 4,3,345995.0,15.169231443728354
+comunas,comun,90,1 de 4,9,1087477.0,47.6775395677145
+comunas,comun,90,2 de 4,6,552645.0,24.229251611206102
+comunas,comun,90,3 de 4,3,294783.0,12.923977377351045
+comunas,comun,90,4 de 4,0,0.0,0.0
+comunas,comun,90,Indeterminada,0,0.0,0.0
+comunas,comun,90,No elegible,0,0.0,0.0
+comunas,comun,90,Sin población,1,0.0,0.0
+comunas,sin_min_area,70,0 de 4,5,604894.0,26.519970187206805
+comunas,sin_min_area,70,1 de 4,11,1314698.0,57.63944057170415
+comunas,sin_min_area,70,2 de 4,4,344104.0,15.086325573238634
+comunas,sin_min_area,70,3 de 4,1,17204.0,0.7542636678504099
+comunas,sin_min_area,70,4 de 4,0,0.0,0.0
+comunas,sin_min_area,70,Indeterminada,0,0.0,0.0
+comunas,sin_min_area,70,No elegible,0,0.0,0.0
+comunas,sin_min_area,70,Sin población,1,0.0,0.0
+comunas,sin_min_area,80,0 de 4,4,454247.0,19.91525275110702
+comunas,sin_min_area,80,1 de 4,11,1269362.0,55.65180411241177
+comunas,sin_min_area,80,2 de 4,5,540087.0,23.678679468630804
+comunas,sin_min_area,80,3 de 4,1,17204.0,0.7542636678504099
+comunas,sin_min_area,80,4 de 4,0,0.0,0.0
+comunas,sin_min_area,80,Indeterminada,0,0.0,0.0
+comunas,sin_min_area,80,No elegible,0,0.0,0.0
+comunas,sin_min_area,80,Sin población,1,0.0,0.0
+comunas,sin_min_area,90,0 de 4,3,345995.0,15.169231443728354
+comunas,sin_min_area,90,1 de 4,9,1087477.0,47.6775395677145
+comunas,sin_min_area,90,2 de 4,6,552645.0,24.229251611206102
+comunas,sin_min_area,90,3 de 4,3,294783.0,12.923977377351045
+comunas,sin_min_area,90,4 de 4,0,0.0,0.0
+comunas,sin_min_area,90,Indeterminada,0,0.0,0.0
+comunas,sin_min_area,90,No elegible,0,0.0,0.0
+comunas,sin_min_area,90,Sin población,1,0.0,0.0
+macrozonas,comun,70,0 de 4,5,604793.0,26.51554211057039
+macrozonas,comun,70,1 de 4,10,1322631.0,57.98724187820597
+macrozonas,comun,70,2 de 4,3,343135.0,15.043842342934806
+macrozonas,comun,70,3 de 4,1,10341.0,0.45337366828883335
+macrozonas,comun,70,4 de 4,0,0.0,0.0
+macrozonas,comun,70,Indeterminada,0,0.0,0.0
+macrozonas,comun,70,No elegible,0,0.0,0.0
+macrozonas,comun,70,Sin población,1,0.0,0.0
+macrozonas,comun,80,0 de 4,4,454146.0,19.910824674470604
+macrozonas,comun,80,1 de 4,11,1473278.0,64.59195931430575
+macrozonas,comun,80,2 de 4,3,343135.0,15.043842342934806
+macrozonas,comun,80,3 de 4,1,10341.0,0.45337366828883335
+macrozonas,comun,80,4 de 4,0,0.0,0.0
+macrozonas,comun,80,Indeterminada,0,0.0,0.0
+macrozonas,comun,80,No elegible,0,0.0,0.0
+macrozonas,comun,80,Sin población,1,0.0,0.0
+macrozonas,comun,90,0 de 4,3,345894.0,15.164803367091938
+macrozonas,comun,90,1 de 4,8,1087706.0,47.68757946424657
+macrozonas,comun,90,2 de 4,5,551663.0,24.186198430444122
+macrozonas,comun,90,3 de 4,3,295637.0,12.96141873821737
+macrozonas,comun,90,4 de 4,0,0.0,0.0
+macrozonas,comun,90,Indeterminada,0,0.0,0.0
+macrozonas,comun,90,No elegible,0,0.0,0.0
+macrozonas,comun,90,Sin población,1,0.0,0.0
+macrozonas,sin_min_area,70,0 de 4,5,604793.0,26.51554211057039
+macrozonas,sin_min_area,70,1 de 4,10,1322631.0,57.98724187820597
+macrozonas,sin_min_area,70,2 de 4,3,343135.0,15.043842342934806
+macrozonas,sin_min_area,70,3 de 4,1,10341.0,0.45337366828883335
+macrozonas,sin_min_area,70,4 de 4,0,0.0,0.0
+macrozonas,sin_min_area,70,Indeterminada,0,0.0,0.0
+macrozonas,sin_min_area,70,No elegible,0,0.0,0.0
+macrozonas,sin_min_area,70,Sin población,1,0.0,0.0
+macrozonas,sin_min_area,80,0 de 4,4,454146.0,19.910824674470604
+macrozonas,sin_min_area,80,1 de 4,11,1473278.0,64.59195931430575
+macrozonas,sin_min_area,80,2 de 4,3,343135.0,15.043842342934806
+macrozonas,sin_min_area,80,3 de 4,1,10341.0,0.45337366828883335
+macrozonas,sin_min_area,80,4 de 4,0,0.0,0.0
+macrozonas,sin_min_area,80,Indeterminada,0,0.0,0.0
+macrozonas,sin_min_area,80,No elegible,0,0.0,0.0
+macrozonas,sin_min_area,80,Sin población,1,0.0,0.0
+macrozonas,sin_min_area,90,0 de 4,3,345894.0,15.164803367091938
+macrozonas,sin_min_area,90,1 de 4,8,1087706.0,47.68757946424657
+macrozonas,sin_min_area,90,2 de 4,5,551663.0,24.186198430444122
+macrozonas,sin_min_area,90,3 de 4,3,295637.0,12.96141873821737
+macrozonas,sin_min_area,90,4 de 4,0,0.0,0.0
+macrozonas,sin_min_area,90,Indeterminada,0,0.0,0.0
+macrozonas,sin_min_area,90,No elegible,0,0.0,0.0
+macrozonas,sin_min_area,90,Sin población,1,0.0,0.0

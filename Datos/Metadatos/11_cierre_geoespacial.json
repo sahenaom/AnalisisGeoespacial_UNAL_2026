@@ -1,0 +1,177 @@
+{
+  "fecha_utc": "2026-12-13T04:10:14.705891+00:00",
+  "crs_analisis": "EPSG:3116",
+  "crs_visor": "EPSG:4326",
+  "insumo_06": "Datos/Procesados/06_Integracion.gpkg",
+  "insumo_06_sha256": "86e6638d8d148cf669423951ad1d39b046b0b5c17c80e4eae22099e2fc46b3db",
+  "base_integridad": "ok",
+  "capas": [
+    "urbano_250",
+    "urbano_500",
+    "urbano_1000",
+    "macrozonas_EOD",
+    "sintesis_malla_250",
+    "sintesis_malla_500",
+    "sintesis_malla_1000",
+    "sintesis_barrios",
+    "sintesis_comunas",
+    "sintesis_macrozonas"
+  ],
+  "conteos": {
+    "urbano_250": 2026,
+    "urbano_500": 563,
+    "urbano_1000": 166,
+    "macrozonas_EOD": 21,
+    "sintesis_malla_250": 2026,
+    "sintesis_malla_500": 563,
+    "sintesis_malla_1000": 166,
+    "sintesis_barrios": 300,
+    "sintesis_comunas": 22,
+    "sintesis_macrozonas": 20
+  },
+  "satelite_estado": "omitido: sin ejecución 10 válida y compatible",
+  "visor_estado": "generado",
+  "capas_visor": [
+    {
+      "campo": "dens_pob",
+      "titulo": "Densidad de población (unidad original 06)",
+      "n_validos": 476,
+      "cortes": [
+        54.843722256054406,
+        7232.0,
+        14244.0,
+        23349.3438111748,
+        32867.93517148172,
+        69726.05869179741
+      ]
+    },
+    {
+      "campo": "pendiente_media_pct",
+      "titulo": "Pendiente media (%)",
+      "n_validos": 476,
+      "cortes": [
+        1.1651890726611018,
+        5.882086078630946,
+        15.256751147393501,
+        22.194731602966453,
+        30.65565083656622,
+        62.098462696647644
+      ]
+    },
+    {
+      "campo": "recta_estaciones_media_pond",
+      "titulo": "Distancia recta media a estaciones (m)",
+      "n_validos": 476,
+      "cortes": [
+        78.64611532150516,
+        369.6207096248999,
+        673.6712892435726,
+        1035.0533618865838,
+        1692.4234772397956,
+        5290.609209557979
+      ]
+    },
+    {
+      "campo": "recta_salud_media_pond",
+      "titulo": "Distancia recta media a salud (m)",
+      "n_validos": 476,
+      "cortes": [
+        36.82472848205673,
+        247.9615011230772,
+        368.9587203870928,
+        531.3097588880943,
+        715.609570617504,
+        2017.3693655973284
+      ]
+    },
+    {
+      "campo": "dens_siniestros",
+      "titulo": "Densidad de registros de siniestros (unidad original 06)",
+      "n_validos": 476,
+      "cortes": [
+        0.0,
+        24.058612783416976,
+        121.38906927686992,
+        244.0,
+        400.0,
+        3032.0
+      ]
+    },
+    {
+      "campo": "clase_sintesis",
+      "titulo": "Síntesis de proximidad",
+      "n_validos": 476,
+      "clases": [
+        "0 de 4",
+        "1 de 4",
+        "2 de 4",
+        "3 de 4",
+        "4 de 4",
+        "Indeterminada",
+        "No elegible",
+        "Sin población"
+      ]
+    }
+  ],
+  "archivos": [
+    "Resultados/Tablas/11_inventario_notebooks.csv",
+    "Resultados/Tablas/11_inventario_productos.csv",
+    "Resultados/Tablas/11_resumen_productos.csv",
+    "Resultados/Tablas/11_control_capas.csv",
+    "Resultados/Tablas/11_catalogo_capas.csv",
+    "Resultados/Tablas/11_sql_tipologias.csv",
+    "Resultados/Tablas/11_sql_acceso.csv",
+    "Resultados/Tablas/11_sql_inventario.csv",
+    "Resultados/Tablas/11_sql_union_satelite.csv",
+    "Resultados/Tablas/11_consulta_espacial.csv",
+    "Resultados/Tablas/11_seleccion_figuras.csv",
+    "Resultados/Tablas/11_matriz_informe.csv",
+    "Resultados/Tablas/11_control_sintesis.csv",
+    "Resultados/Tablas/11_resumen_sintesis.csv",
+    "Resultados/Tablas/11_sensibilidad_sintesis.csv",
+    "Resultados/Tablas/11_estabilidad_sintesis.csv",
+    "Resultados/Tablas/11_dimensiones_sintesis.csv",
+    "Resultados/Tablas/11_sintesis_administrativa.csv",
+    "Resultados/Tablas/11_contraste_od_sintesis.csv",
+    "Resultados/Tablas/11_asociaciones_od_sintesis.csv",
+    "Datos/Procesados/11_Base_espacial.gpkg",
+    "Resultados/Mapas/11/11_consulta_espacial.png",
+    "Resultados/Mapas/11/11_consulta_espacial.svg",
+    "Resultados/Mapas/11/11_01_mapa_sintesis.png",
+    "Resultados/Mapas/11/11_01_mapa_sintesis.svg",
+    "Resultados/Mapas/11/11_02_poblacion_asociada.png",
+    "Resultados/Mapas/11/11_02_poblacion_asociada.svg",
+    "Resultados/Mapas/11/11_03_sensibilidad_umbral.png",
+    "Resultados/Mapas/11/11_03_sensibilidad_umbral.svg",
+    "Resultados/Mapas/11/11_04_sensibilidad_soporte.png",
+    "Resultados/Mapas/11/11_04_sensibilidad_soporte.svg",
+    "Resultados/Mapas/11/11_Visor_territorial.html"
+  ],
+  "alcance": "inventario, consultas y síntesis descriptiva; sin validación automática de hallazgos",
+  "sintesis": {
+    "insumo_06B": "Datos/Procesados/06B_Barrios.gpkg",
+    "sha256_06B": "cc6432aaa0fe5e0986763176916c1ecc55185d8990fc2ddffd2180c9ca68470f",
+    "distancia_euclidiana_m": 800,
+    "umbral_principal_pct": 80,
+    "sensibilidad_pct": [
+      70,
+      80,
+      90
+    ],
+    "min_datos_pct": 95.0,
+    "criterios": [
+      "comun",
+      "sin_min_area"
+    ],
+    "dimensiones": [
+      "salud",
+      "educacion",
+      "bus",
+      "estaciones"
+    ],
+    "regla": "intervalos conservadores de cobertura; cuatro dimensiones determinadas; sin pesos",
+    "poblacion": "residente en unidad, no personas privadas de servicio"
+  },
+  "postgis": "ejemplo SQL no ejecutado",
+  "publicacion": "revisión manual previa; no datos originales"
+}

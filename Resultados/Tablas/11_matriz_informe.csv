@@ -1,0 +1,10 @@
+﻿bloque,notebooks,evidencia,control_previo
+Caracterización territorial,01,"Población, relieve, delimitación","Verificar fuentes, cobertura y unidades"
+Oferta de transporte y equipamientos,02/02B/02C,Distribución y modelos de puntos,Distinguir oferta observada de servicio efectivo
+Estructura espacial,03/03B/03C,"Patrones, autocorrelación y tipologías",Verificar sensibilidad a unidad espacial
+Accesibilidad,04,Distancias y oportunidades,No extrapolar piloto de red
+Movilidad,05,EOD en macrozonas,No desagregar viajes a celdas sin modelo
+Integración,06,Asociaciones y validación,No interpretar asociaciones como efectos causales
+Complementos,06B/07/08/09/10,"MAUP, modelos avanzados, geoestadística y satélite",Incluir solo resultados revisados y válidos
+Síntesis territorial,11,"Concurrencia de condiciones desfavorables, sensibilidad y población residente","No interpretar como acceso efectivo, exclusión o necesidad individual"
+Cierre reproducible,11,"Inventario, SQL y visor",No publicar datos sin revisión de permisos
