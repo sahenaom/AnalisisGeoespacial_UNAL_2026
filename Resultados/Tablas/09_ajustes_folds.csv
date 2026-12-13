@@ -1,0 +1,11 @@
+﻿validacion,fold,n_train,familia,rango,nugget,kernel_GP
+aleatoria,1,480,gaussiano,6823.945572907041,21025.81340793761,"1.17**2 * Matern(length_scale=3.91, nu=1.5) + WhiteKernel(noise_level=0.00645)"
+aleatoria,2,480,gaussiano,6338.8170473121045,12763.874307244978,"1.17**2 * Matern(length_scale=3.94, nu=1.5) + WhiteKernel(noise_level=0.00518)"
+aleatoria,3,480,gaussiano,6397.719590748495,16317.437091933869,"1.23**2 * Matern(length_scale=4.21, nu=1.5) + WhiteKernel(noise_level=0.00597)"
+aleatoria,4,480,esferico,13458.623449815737,3.18684439806542e-17,"1.17**2 * Matern(length_scale=4.06, nu=1.5) + WhiteKernel(noise_level=0.00791)"
+aleatoria,5,480,esferico,13355.37783421847,5.7417356645116305e-19,"1.24**2 * Matern(length_scale=4.19, nu=1.5) + WhiteKernel(noise_level=0.00642)"
+espacial,1,480,gaussiano,7460.594113003013,22657.137182492337,"1.13**2 * Matern(length_scale=4, nu=1.5) + WhiteKernel(noise_level=0.00592)"
+espacial,2,480,esferico,13261.70435163165,2.5747225412360065e-12,"1.33**2 * Matern(length_scale=4.52, nu=1.5) + WhiteKernel(noise_level=0.00707)"
+espacial,3,480,gaussiano,6280.233399186671,10787.690870859189,"1.12**2 * Matern(length_scale=3.72, nu=1.5) + WhiteKernel(noise_level=0.00575)"
+espacial,4,480,esferico,12661.704791191867,4.115116381740705e-15,"1.2**2 * Matern(length_scale=3.98, nu=1.5) + WhiteKernel(noise_level=0.00726)"
+espacial,5,480,gaussiano,6547.248174244251,11445.46110630723,"1.13**2 * Matern(length_scale=3.92, nu=1.5) + WhiteKernel(noise_level=0.00516)"

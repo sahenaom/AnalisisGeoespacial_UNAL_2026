@@ -1,0 +1,49 @@
+{
+  "fuente": "Elevacion_Medellin_10m_provisional.tif",
+  "crs": "PROJCS[\"MAGNA_Transverse_Mercator\",GEOGCS[\"MAGNA-SIRGAS\",DATUM[\"Marco_Geocentrico_Nacional_de_Referencia\",SPHEROID[\"GRS 1980\",6378137,298.257222101004,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6686\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4686\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",4.59620041666667],PARAMETER[\"central_meridian\",-74.0775079166667],PARAMETER[\"scale_factor\",1],PARAMETER[\"false_easting\",1000000],PARAMETER[\"false_northing\",1000000],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+  "unidad": "unidad de banda",
+  "semilla": 2026,
+  "paso": [
+    99.97083485235144,
+    99.96598639455783
+  ],
+  "n_muestra": 600,
+  "bloque_m": 2000,
+  "folds": 5,
+  "idw": {
+    "k": 12,
+    "p": 2
+  },
+  "kriging": {
+    "familia": "gaussiano",
+    "nugget": 17485.961989170264,
+    "sill_parcial": 221766.87092324087,
+    "sill_total": 239252.83291241113,
+    "rango": 6396.751952837,
+    "alcance_aprox": 11071.615868917348,
+    "error_ponderado": 0.005056527990778048
+  },
+  "gp": "1.2**2 * Matern(length_scale=4, nu=1.5) + WhiteKernel(noise_level=0.0061)",
+  "validacion": "KFold y GroupKFold; ajustes por fold; referencia interna DTM",
+  "limitacion": "No validación independiente; incertidumbre condicional a modelo e hiperparámetros; tendencia y anisotropía posibles",
+  "rasters": [
+    "09_idw.tif",
+    "09_kriging.tif",
+    "09_gp_matern.tif",
+    "09_kriging_sd.tif",
+    "09_gp_matern_sd.tif",
+    "09_distancia_muestra.tif",
+    "09_dentro_envolvente.tif"
+  ],
+  "tablas": [
+    "control",
+    "variogramas_ajuste",
+    "variograma_experimental",
+    "variograma_direccional",
+    "validacion_folds",
+    "validacion_resumen",
+    "ajustes_folds",
+    "evaluacion_referencia",
+    "inventario_figuras"
+  ]
+}
