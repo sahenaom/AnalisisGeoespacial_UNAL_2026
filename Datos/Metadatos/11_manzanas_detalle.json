@@ -1,0 +1,39 @@
+{
+  "fecha_utc": "2026-12-13T04:33:44.904481+00:00",
+  "version": "3.0",
+  "crs": "EPSG:3116",
+  "insumos": {
+    "Datos/Procesados/04_Accesibilidad.gpkg": "1eff8342d7a4da64d082765f31b9bc6629a0a8d0e0414e47b71ad76c36e6ef20",
+    "Datos/Procesados/Manzanas_Medellin_caracterizadas.gpkg": "27caa3f8fb9147d592ebf16985e13ddb572fc55d1b97b188c170baa651ea4781",
+    "Datos/Procesados/06B_Barrios.gpkg": "cc6432aaa0fe5e0986763176916c1ecc55185d8990fc2ddffd2180c9ca68470f"
+  },
+  "poblacion": "DANE 2018 asignada a punto representativo; no viviendas individuales",
+  "ambito": "urbano POT según punto representativo; polígonos completos para visualizar, no recorte proporcional de población",
+  "dimensiones": [
+    "salud",
+    "educacion",
+    "bus",
+    "estaciones"
+  ],
+  "umbrales_m": [
+    400,
+    800,
+    1200
+  ],
+  "umbral_principal_m": 800,
+  "regla": "distancia estrictamente mayor al umbral; cuatro dimensiones determinadas; sin ponderaciones; sin umbral mínimo de superficie",
+  "comparacion_red": "mismos orígenes poblados del piloto y destinos enlazados por categoría; no cobertura municipal; rutas sin resolver no equivalen a déficit",
+  "limitaciones": "no accesibilidad efectiva, no frecuencia, capacidad, tiempos ni accesibilidad universal; los polígonos son soporte visual del punto; mapa no comparable directamente con cobertura del 80% en mallas",
+  "productos": [
+    "Datos/Procesados/11_Manzanas_detalle.gpkg",
+    "Resultados/Tablas/11_manzanas_control.csv",
+    "Resultados/Tablas/11_manzanas_sintesis.csv",
+    "Resultados/Tablas/11_manzanas_dimensiones.csv",
+    "Resultados/Tablas/11_manzanas_transicion_red.csv",
+    "Resultados/Mapas/11/11_06_sintesis_manzanas_recta.png",
+    "Resultados/Mapas/11/11_06_sintesis_manzanas_recta.svg",
+    "Resultados/Mapas/11/11_07_sintesis_manzanas_red_piloto.png",
+    "Resultados/Mapas/11/11_07_sintesis_manzanas_red_piloto.svg"
+  ],
+  "publicacion": "GeoPackage detallado local; revisar autorización y tamaños antes de publicar mapas y tablas agregadas"
+}
