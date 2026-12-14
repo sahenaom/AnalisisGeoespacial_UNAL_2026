@@ -1,115 +1,73 @@
-# Territorio, movilidad y accesibilidad en Medellín
+# Accesibilidad urbana y heterogeneidad territorial en Medellín
 
-**Autor:** Santiago Henao Mejía  
-Ingeniero Civil – Especialista en Vías y Transporte  
-Maestría en Infraestructura y Sistemas de Transporte
+**Título del artículo:** Accesibilidad urbana y heterogeneidad territorial en Medellín: un análisis geoespacial multiescalar de la distribución de oportunidades, la topografía y la movilidad.
 
-**Curso:** Análisis Geoespacial – 2026-II  
-**Profesor:** Edier Vicente Aristizábal Giraldo  
-Universidad Nacional de Colombia – Facultad de Minas – Sede Medellín
+**Autor:** Santiago Henao Mejía — Ingeniero Civil, Especialista en Vías y Transporte. Maestría en Infraestructura y Sistemas de Transporte.  
+**Curso:** Análisis Geoespacial, 2026-II.  
+**Profesor:** Edier Vicente Aristizábal Giraldo.  
+**Institución:** Universidad Nacional de Colombia, Facultad de Minas, Sede Medellín.
 
-## Pregunta de investigación
+## Pregunta y objetivo
 
 ¿Cómo se relacionan espacialmente las condiciones territoriales con la accesibilidad y la movilidad en Medellín?
 
-## Descripción del proyecto
+El objetivo es caracterizar e integrar las condiciones territoriales, la distribución de oportunidades, la proximidad y accesibilidad por redes y la movilidad observada, identificando patrones espaciales, asociaciones y sensibilidad al soporte territorial. El proyecto constituye un antecedente metodológico para la investigación de corredores urbanos; no es una evaluación definitiva de dichos corredores.
 
-El proyecto explora las relaciones espaciales entre las condiciones territoriales, la distribución de oportunidades urbanas, la accesibilidad por redes y la movilidad observada en Medellín.
+## Alcance y datos
 
-Se plantea como un antecedente metodológico para la investigación de corredores urbanos, mediante la integración de información geográfica y herramientas de análisis espacial.
+Se estudia Medellín con delimitaciones municipales y urbanas diferenciadas y contexto metropolitano cuando lo requieren las redes y los flujos de movilidad. Los soportes de análisis comprenden manzanas censales, mallas de 250, 500 y 1.000 m, barrios, comunas y macrozonas EOD; la cobertura efectiva varía entre productos. Los insumos incluyen población, estratificación, relieve y pendientes, equipamientos, unidades económicas, infraestructura y oferta registrada de transporte público, registros de siniestros y matrices de viajes de la EOD 2025. Véase el [inventario de datos](docs/INVENTARIO_DATOS.md) para fuentes, condiciones de disponibilidad y trazabilidad.
 
-## Dimensiones de análisis
+## Cadena de análisis
 
-| Dimensión | Componentes |
+| Notebook | Contenido |
 |---|---|
-| Territorio | Topografía, pendientes, población y condiciones socioeconómicas. |
-| Movilidad | Infraestructura vial, transporte público y patrones de desplazamiento. |
-| Accesibilidad | Distribución de oportunidades, equipamientos y conectividad por redes. |
+| [00 — Adquisición de datos](Notebooks/00_Adquisicion_datos.ipynb) | Inventario, lectura, control de insumos y rutas. |
+| [01 — Caracterización territorial](Notebooks/01_Caracterizacion_territorial.ipynb) | Población, relieve, pendientes, estratos y delimitaciones. |
+| [02 — Análisis de puntos](Notebooks/02_Analisis_puntos.ipynb) | Centrografía, cuadrantes, KDE, vecino próximo y funciones F, G, K y L. |
+| [02B — Transporte público colectivo](Notebooks/02B_Transporte_publico_colectivo.ipynb) | Oferta registrada, rutas, paraderos y cobertura geométrica potencial. |
+| [02C — Modelos estadísticos](Notebooks/02C_Modelos_estadisticos.ipynb) | Modelización estadística y diagnóstico. |
+| [03 — Análisis de áreas](Notebooks/03_Analisis_areas.ipynb) | Autocorrelación, relaciones bivariadas, regresión y efectos espaciales. |
+| [03B — Cartografía temática](Notebooks/03B_Cartografia_tematica.ipynb) | Clasificación, leyendas comparables y sensibilidad multiescalar. |
+| [03C — Clustering y regionalización](Notebooks/03C_Clustering_regionalizacion.ipynb) | Tipologías, agrupamiento, regionalización y sensibilidad. |
+| [04 — Accesibilidad por redes](Notebooks/04_Accesibilidad_redes.ipynb) | Proximidad euclidiana y análisis de red en la ventana piloto. |
+| [05 — Movilidad](Notebooks/05_Analisis_movilidad.ipynb) | EOD 2025, generación y atracción, flujos y líneas de deseo. |
+| [06 — Integración territorial](Notebooks/06_Integracion_territorial.ipynb) | Asociaciones entre dimensiones y síntesis multiescalar. |
+| [06B — Análisis barrial y MAUP](Notebooks/06B_Analisis_barrial_MAUP.ipynb) | Comparación de soportes y sensibilidad a la agregación territorial. |
+| [07 — Heterogeneidad espacial](Notebooks/07_Heterogeneidad_espacial.ipynb) | Variación espacial de relaciones y modelos locales; MGWR opcional no ejecutado. |
+| [08 — Modelos espaciales avanzados](Notebooks/08_Modelos_espaciales_avanzados.ipynb) | Modelos de rezagos, dependencia y efectos latentes espaciales; consultar diagnósticos de cada ajuste. |
+| [09 — Geoestadística](Notebooks/09_Geoestadistica.ipynb) | Análisis geoestadístico y evaluación de modelos. |
+| [10 — Sensores remotos y GEE](Notebooks/10_Sensores_remotos_GEE.ipynb) | Flujo preparado; ejecución satelital bloqueada por dependencia no instalada. |
+| [11 — Bases espaciales y geovisualización](Notebooks/11_Bases_datos_espaciales_geovisualizacion.ipynb) | Inventario, consultas, síntesis territorial, análisis por manzanas y visor. |
 
-## Datos
+## Resultados y organización
 
-| Tipo de información | Capa o componente |
-|---|---|
-| Puntos (0D) | Equipamientos y elementos del sistema de transporte. |
-| Líneas (1D) | Red vial y redes de transporte público. |
-| Áreas (2D) | Unidades territoriales y variables socioeconómicas. |
-| Superficies ráster | Modelo digital del terreno y pendientes. |
-| Matrices | Información de movilidad y relaciones origen-destino. |
+Al cierre de la fase analítica se encuentran publicados 17 notebooks y 176 archivos CSV en `Resultados/Tablas/` (inventario de la rama main, 13 de diciembre de 2026). El número de archivos no equivale al número de hallazgos ni a una validación independiente de los modelos.
 
-Las fuentes, características y condiciones de disponibilidad de los datos se documentan en el [inventario de datos](docs/INVENTARIO_DATOS.md).
+- [Datos/](Datos/): organización de insumos y metadatos; los datos originales o restringidos no se redistribuyen automáticamente.
+- [Notebooks/](Notebooks/): código, explicaciones y resultados de ejecución.
+- [Resultados/Tablas/](Resultados/Tablas/): resultados tabulares y controles.
+- [Resultados/Mapas/](Resultados/Mapas/): cartografía, figuras PNG/SVG y visores HTML.
+- [Exploratorio/](Exploratorio/): ejercicios y antecedentes.
+- [Articulo/](Articulo/): manuscrito científico en preparación.
+- [Presentaciones/](Presentaciones/): materiales de sustentación.
+- [docs/](docs/): inventario, bitácora, decisiones y plan de investigación.
 
-## Metodología
-
-El proyecto se desarrolla mediante una secuencia de análisis geoespaciales implementados en Jupyter Notebooks:
-
-1. Adquisición y preparación de datos.
-2. Caracterización territorial.
-3. Análisis de patrones espaciales de puntos.
-4. Caracterización del transporte público colectivo.
-5. Análisis de áreas y relaciones espaciales.
-6. Análisis de accesibilidad mediante redes.
-7. Análisis de movilidad.
-8. Integración e interpretación de resultados.
-
-La metodología se complementará progresivamente con las herramientas de análisis espacial abordadas durante el curso.
-
-## Notebooks
-
-| Archivo | Contenido |
-|---|---|
-| [00 - Adquisición de datos](Notebooks/00_Adquisicion_datos.ipynb) | Inventario y preparación de insumos. |
-| [01 - Caracterización territorial](Notebooks/01_Caracterizacion_territorial.ipynb) | Condiciones físicas y socioeconómicas. |
-| [02 - Análisis de puntos](Notebooks/02_Analisis_puntos.ipynb) | Distribución espacial de elementos urbanos. |
-| [02B - Transporte público colectivo](Notebooks/02B_Transporte_publico_colectivo.ipynb) | Caracterización del transporte colectivo. |
-| [03 - Análisis de áreas](Notebooks/03_Analisis_areas.ipynb) | Análisis de unidades territoriales. |
-| [04 - Accesibilidad por redes](Notebooks/04_Accesibilidad_redes.ipynb) | Relaciones de conectividad y acceso. |
-| [05 - Análisis de movilidad](Notebooks/05_Analisis_movilidad.ipynb) | Patrones de desplazamiento. |
-
-## Organización del repositorio
-
-| Carpeta | Contenido |
-|---|---|
-| [Datos/](Datos/) | Insumos y metadatos. |
-| [Notebooks/](Notebooks/) | Desarrollo de los análisis geoespaciales. |
-| [Resultados/](Resultados/) | Mapas, figuras, tablas y capas. |
-| [Exploratorio/](Exploratorio/) | Análisis preliminares y antecedentes. |
-| [Presentaciones/](Presentaciones/) | Presentaciones académicas del proyecto. |
-| [Articulo/](Articulo/) | Manuscrito científico previsto. |
-| [docs/](docs/) | Documentación técnica y metodológica. |
-
-## Alcance y estado del proyecto
-
-El proyecto se encuentra en desarrollo durante el semestre 2026-II.
-
-Los análisis constituyen una aproximación metodológica al estudio de las relaciones entre territorio, movilidad y accesibilidad. No representan todavía una evaluación definitiva de corredores urbanos ni permiten establecer relaciones causales.
+Productos de cierre: [matriz para el informe](Resultados/Tablas/11_matriz_informe.csv), [selección de figuras](Resultados/Tablas/11_seleccion_figuras.csv), [metadatos de síntesis](Datos/Metadatos/11_cierre_geoespacial.json) y [visor territorial](Resultados/Mapas/11/11_Visor_territorial.html) (descargar y abrir localmente si GitHub muestra el código HTML).
 
 ## Reproducibilidad
 
-<details>
-<summary>Configuración del entorno y ejecución de los análisis</summary>
+Entorno de ejecución observado: Windows 11 de 64 bits, Miniconda, Python 3.12.16 y paquetes de conda-forge. El archivo [`environment.yml`](environment.yml) recoge las versiones identificadas mediante auditoría de importaciones en los 17 notebooks; `openpyxl` e `ipykernel` se incluyen por su función en la lectura de Excel y la ejecución en Jupyter, sin versión comprobada. No constituye un lockfile ni ha sido probado mediante una instalación limpia independiente.
 
-1. Clonar el repositorio y disponer de los insumos autorizados descritos en `docs/INVENTARIO_DATOS.md`.
+1. Clonar el repositorio y obtener los insumos autorizados según `docs/INVENTARIO_DATOS.md`.
+2. Crear un entorno en una terminal con Conda disponible: `conda env create -f environment.yml`.
+3. Activar `geoespacial2026` y seleccionarlo como kernel Jupyter en VS Code.
+4. Consultar `config.example.json` para adaptar rutas y crear, si se requiere, `config.local.json` sin publicar rutas privadas.
+5. Ejecutar el notebook 00 para verificar insumos y seguir la cadena de análisis, respetando las dependencias entre notebooks y las configuraciones particulares. No es necesario reinstalar el entorno original si ya funciona.
 
-2. Crear el entorno de trabajo mediante Conda:
+El entorno base no incluye `libpysal`, `mgwr` ni `earthengine-api`, ausentes durante la ejecución auditada. La forma alfa del 02 fue omitida; MGWR del 07 no se ajustó; el 10 no obtuvo productos satelitales. El 11 registra la omisión de la integración satelital. Estas extensiones podrían habilitarse en un entorno separado si se amplía la investigación; Earth Engine requiere además acceso, proyecto habilitado y autenticación. El ejemplo PostGIS del 11 no se ejecutó.
 
-   ```bash
-   conda env create -f environment.yml
-   ```
+## Interpretación y limitaciones
 
-   Alternativamente, en Windows se ha utilizado:
+Los resultados son descriptivos y asociativos, no causales. Deben distinguirse las distancias geométricas de los recorridos por red, la proximidad potencial del acceso efectivo, la oferta autorizada del servicio observado, la estratificación del ingreso y la población residente asociada a una unidad de la población efectivamente privada de un servicio. Los registros de siniestros no equivalen a tasas de riesgo sin exposición. Los indicadores agregados dependen del soporte territorial, los umbrales, la cobertura de datos y la delimitación; no se atribuyen valores de movilidad de macrozonas a individuos ni a manzanas sin una metodología de desagregación validada. La síntesis de proximidad usa cuatro dimensiones (salud, educación, bus y estaciones), sin pesos, y controles de sensibilidad. Los resultados que se incorporen al artículo deberán contrastarse con los diagnósticos, supuestos y archivos de salida correspondientes.
 
-   ```bash
-   conda create -n geoespacial2026 --override-channels -c conda-forge python=3.12 pandas numpy geopandas rasterio shapely pyproj matplotlib ipykernel openpyxl -y
-   ```
-
-3. Abrir el repositorio en Visual Studio Code y seleccionar el entorno `geoespacial2026` en Jupyter.
-
-4. Utilizar `config.example.json` como referencia para configurar las rutas de los datos. La disposición local prevista ubica la biblioteca de datos dos niveles por encima del repositorio. Si es necesario, adaptar las rutas mediante `config.local.json`, sin publicar la configuración privada.
-
-5. Ejecutar el notebook `00_Adquisicion_datos.ipynb` y verificar la disponibilidad de los insumos antes de continuar con los análisis.
-
-Los datos originales se conservan sin modificaciones. Los archivos de gran tamaño y aquellos sujetos a restricciones de redistribución no se incluyen en el repositorio.
-
-La disponibilidad de los insumos, los permisos de redistribución y la reproducibilidad de los resultados están sujetos a verificación.
-
-</details>
+**Estado:** fase analítica cerrada para el alcance del curso; documentación, manuscrito y presentación en consolidación.

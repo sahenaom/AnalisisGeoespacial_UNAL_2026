@@ -1,15 +1,30 @@
+# Dependencias directas del entorno utilizado, auditadas en los 17 notebooks.
+# No es un lockfile: dependencias transitivas se resuelven con conda-forge.
+# openpyxl e ipykernel: necesarios para Excel y Jupyter, versiones no verificadas.
 name: geoespacial2026
 channels:
   - conda-forge
   - nodefaults
 dependencies:
-  - python=3.12
-  - pandas
-  - numpy
-  - geopandas
-  - rasterio
-  - shapely
-  - pyproj
-  - matplotlib
+  - python=3.12.16
+  - ipython=9.19.1
   - ipykernel
   - openpyxl
+  - branca=0.8.2
+  - folium=1.0.0
+  - geopandas=1.2.1
+  - matplotlib=3.11.2
+  - networkx=3.7
+  - numpy=2.5.5
+  - pandas=3.1.2
+  - pyogrio=0.13.0
+  - pyproj=3.8.0
+  - rasterio=1.5.2
+  - requests=2.34.2
+  - scipy=1.18.1
+  - shapely=2.2.0
+  - scikit-learn=1.9.1
+  - statsmodels=0.15.0
+  - threadpoolctl=3.8.0
+# Extensiones opcionales no instaladas en la ejecución documentada:
+# libpysal (forma alfa), mgwr (MGWR), earthengine-api (Google Earth Engine).
