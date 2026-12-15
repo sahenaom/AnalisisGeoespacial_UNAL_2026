@@ -1,0 +1,2 @@
+﻿destino,modelo,estado,iteraciones,score_final,advertencias
+bus,MGWR,dependencia no disponible: No module named 'mgwr',,,

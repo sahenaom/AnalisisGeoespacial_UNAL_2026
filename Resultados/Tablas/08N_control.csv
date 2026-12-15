@@ -1,0 +1,2 @@
+﻿n_original,n_validas,n_islas_excluidas,n_modelo,componentes,area_km2,siniestros,vecinos_media,predictores
+166,125,0,125,2,108.01295065343614,29471,6.624,"dens_pob,dens_equipamientos,dens_bus"

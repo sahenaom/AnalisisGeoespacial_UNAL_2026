@@ -1,0 +1,10 @@
+﻿ambito,condicion,longitud_km,porcentaje
+grafo_total,valida,10989.324788687518,99.70837188740406
+grafo_total,sin_elevacion,0.0,0.0
+grafo_total,pendiente_extrema,32.14169468585611,0.29162811259594196
+ambos_extremos_nucleo,valida,5871.529697672742,99.74143303489939
+ambos_extremos_nucleo,sin_elevacion,0.0,0.0
+ambos_extremos_nucleo,pendiente_extrema,15.22119312135945,0.2585669651006103
+resto_grafo,valida,5117.79509101463,99.67046857300234
+resto_grafo,sin_elevacion,0.0,0.0
+resto_grafo,pendiente_extrema,16.92050156449675,0.3295314269976483

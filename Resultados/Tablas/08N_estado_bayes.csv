@@ -1,0 +1,8 @@
+﻿modelo,estado
+Base,diagnostico_preliminar_ok
+Leroux,convergencia_insuficiente
+Base_NB2,diagnostico_preliminar_ok
+ICAR,diagnostico_preliminar_ok
+BYM2,diagnostico_preliminar_ok
+LGCP_aprox,diagnostico_preliminar_ok
+Leroux_NB2,interrumpido_costo_computacional

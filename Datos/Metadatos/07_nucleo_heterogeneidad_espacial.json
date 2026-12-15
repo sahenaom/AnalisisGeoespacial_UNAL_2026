@@ -1,0 +1,68 @@
+{
+  "ambito": "núcleo urbano principal POT, 06B",
+  "elegibilidad": "area >= 0.0625 km2 y población positiva; cobertura de distancia >=95%; predictores finitos",
+  "crs": "EPSG:3116",
+  "fuente": "06B_Nucleo.gpkg",
+  "fuente_bytes": 14413824,
+  "fuente_modificado_UTC": "2026-12-14T22:30:56.305734396+00:00",
+  "malla_m": 500,
+  "bloque_m": 2000,
+  "destinos": [
+    "bus"
+  ],
+  "semilla": 2026,
+  "cobertura_pct": 95.0,
+  "predictores": [
+    "dens_pob",
+    "pendiente_media_pct",
+    "dens_unidades_economicas"
+  ],
+  "respuesta": "log(1+distancia euclidiana media ponderada)",
+  "fracciones_gwr": [
+    0.2,
+    0.35,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "cond_max_gwr": 100000000.0,
+  "alfas_svc": [
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "svc_centros": 12,
+  "svc_escala_m": 2000.0,
+  "cv": "GroupKFold externo 5, interno 3; selección final 5; MGWR sin CV",
+  "mgwr_activado": true,
+  "versiones": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "geopandas": "1.2.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "mgwr": null
+  },
+  "seleccion_final": {
+    "bus": {
+      "GWR": 0.2,
+      "SVC": 1.0
+    }
+  },
+  "tablas": [
+    "control_muestra",
+    "validacion",
+    "folds",
+    "busqueda_parametros",
+    "diagnostico",
+    "coeficientes",
+    "anchos",
+    "estado_modelos",
+    "inventario_figuras"
+  ],
+  "capas": [
+    "urbano_500_bus"
+  ],
+  "limitaciones": "Exploratorio, ecológico, sin causalidad ni inferencia local; red peatonal no extrapolada."
+}

@@ -1,0 +1,10 @@
+﻿insumo,archivo,bytes
+municipio,Limite_Medellin_GeoMedellin.gpkg,417792
+pot,Clasificacion_suelo_Medellin.gpkg,2777088
+barrios,Barrios_Veredas_Medellin.gpkg,4972544
+comunas,Comunas_Corregimientos_Medellin.gpkg,2535424
+acceso,04_Accesibilidad.gpkg,21094400
+puntos,02_Patrones_puntuales.gpkg,9117696
+bus,02B_paraderos.gpkg,454656
+integracion,06_Integracion.gpkg,6881280
+pendiente,Pendiente_Medellin_10m_provisional.tif,13398897

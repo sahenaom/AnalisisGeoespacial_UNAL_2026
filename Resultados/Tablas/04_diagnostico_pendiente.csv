@@ -1,2 +1,2 @@
-﻿habilitado,fraccion_longitud_arcos_pendiente_valida,motivo
-True,0.90403214208945,escenario exploratorio
+﻿habilitado,fraccion_longitud_arcos_pendiente_valida,fraccion_longitud_arcos_nucleo_pendiente_valida,pct_nodos_elevacion_valida,fraccion_longitud_sin_elevacion,fraccion_longitud_pendiente_extrema,motivo,dtm_fuente,dtm_crs,dtm_res_x,dtm_res_y,dtm_unidad_vertical,dtm_nodata,dtm_escala,dtm_offset,muestreo
+True,0.9970837188740406,0.9974143303489938,100.0,0.0,0.0029162811259594193,escenario exploratorio,DEM_VALLE.tif,EPSG:3116,2.0,2.0,no declarada; hipótesis metros,-3.4028230607370965e+38,1.0,0.0,bilineal por ventanas; sin extrapolación

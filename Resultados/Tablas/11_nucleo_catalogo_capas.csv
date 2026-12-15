@@ -1,0 +1,12 @@
+﻿table_name,data_type,srs_id
+barrios,features,3116.0
+catalogo_notebooks,attributes,
+catalogo_productos,attributes,
+comunas,features,3116.0
+contraste_macrozonas,features,3116.0
+macrozonas,features,3116.0
+macrozonas_EOD,features,3116.0
+malla_1000,features,3116.0
+malla_250,features,3116.0
+malla_500,features,3116.0
+modelo07_bus,features,3116.0

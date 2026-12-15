@@ -1,0 +1,21 @@
+﻿campo,titulo,min,max,regla
+pob2018,Habitantes por manzana,0.0,700.3199999999997,P98; saturación solo visual
+deficit_poblacional,Personas × categorías fuera de 800 m,0.0,1178.9199999999983,P98; saturación solo visual
+pendiente_media_pct,Pendiente media (%),0.0,54.26778442477225,P98; saturación solo visual
+sint_delta_min_promedio,"Δ minutos medios (4 destinos, muestra pareada)",-0.8022080463866672,6.34617905709262,P98; saturación solo visual
+dens_pob,Densidad poblacional nuclear (hab/km²),0.0,47552.477619000085,P98; saturación solo visual
+viajes_atraidos_km2_zona,Viajes atraídos/km² de zona EOD completa,0.0,72742.99012056117,P98; saturación solo visual
+sint_n_red_pareada,Número medio de categorías fuera de 800 m,0.0,2.208104752321804,P98; saturación solo visual
+viajes_atraidos_km2_zona,Viajes atraídos/km² de zona EOD completa,0.0,72742.99012056117,P98; saturación solo visual
+dens_siniestros_nucleo,Registros 2025/km² del núcleo,0.0,616.4526935412918,P98; saturación solo visual
+viajes_atraidos_km2_zona,Viajes atraídos/km² de zona EOD completa,0.0,72742.99012056117,P98; saturación solo visual
+sint_n_red_pareada,Categorías deficitarias medias (0–4),0.0,4.0,rango fijo
+dens_siniestros_nucleo,Registros de siniestros/km²,0.0,1025.5999999999995,P98; saturación solo visual
+enlace_nodo_m,Distancia al nodo OSM (m),0.0,200.0,rango fijo
+recta_bus,Distancia recta a paradero (m),0.0,1200.0,umbrales fijos; clase abierta >1200
+sint_recta_bus,malla_250 | distancia recta a paradero,0.0,1200.0,umbrales fijos; clase abierta >1200
+sint_recta_bus,malla_500 | distancia recta a paradero,0.0,1200.0,umbrales fijos; clase abierta >1200
+sint_recta_bus,malla_1000 | distancia recta a paradero,0.0,1200.0,umbrales fijos; clase abierta >1200
+sint_recta_bus,barrios | distancia recta a paradero,0.0,1200.0,umbrales fijos; clase abierta >1200
+sint_recta_bus,comunas | distancia recta a paradero,0.0,1200.0,umbrales fijos; clase abierta >1200
+sint_recta_bus,macrozonas | distancia recta a paradero,0.0,1200.0,umbrales fijos; clase abierta >1200

@@ -1,11 +1,26 @@
 {
   "crs": "EPSG:3116",
   "poblacion": "DANE CNPV 2018; punto representativo por manzana",
-  "ambito_principal": "suelo urbano POT",
-  "red": "OSM local, cobertura parcial, piloto con margen interior",
-  "teselas": 12,
-  "max_conector_m": 100.0,
-  "margen_m": 500.0,
+  "ambito_principal": "mayor componente continuo del suelo urbano POT; rural colindante como complemento",
+  "red": "OSM ampliada; margen externo 2 km; fecha histórica común",
+  "fecha_OSM": "2026-12-04T01:27:28Z",
+  "tolerancia_colindancia_m": 1.0,
+  "alias_compatibilidad": "piloto_red y piloto_urbano identifican el núcleo; rural_colindante separado",
+  "control_osm": {
+    "teselas_validas": 38,
+    "vias_unicas": 56439,
+    "nodos_unicos": 302761,
+    "registros_duplicados": 1894,
+    "cobertura_nominal_urbana_pct": 100.0,
+    "area_objetivo_no_cubierta_m2": 0.0,
+    "fecha_OSM": "2026-12-04T01:27:28Z",
+    "MB": 30.38
+  },
+  "teselas": 38,
+  "max_conector_m": null,
+  "max_conector_sensibilidad_m": 100.0,
+  "indicador_enlace": "enlace_nodo_m: distancia geométrica al nodo OSM más próximo, sin verificación de transitabilidad; sens100_* escenario restringido",
+  "margen_m": 2000.0,
   "umbrales_m": [
     400,
     800,
@@ -14,8 +29,21 @@
   "velocidad_plana_kmh": 4.5,
   "pendiente": {
     "habilitado": true,
-    "fraccion_longitud_arcos_pendiente_valida": 0.90403214208945,
-    "motivo": "escenario exploratorio"
+    "fraccion_longitud_arcos_pendiente_valida": 0.9970837188740406,
+    "fraccion_longitud_arcos_nucleo_pendiente_valida": 0.9974143303489938,
+    "pct_nodos_elevacion_valida": 100.0,
+    "fraccion_longitud_sin_elevacion": 0.0,
+    "fraccion_longitud_pendiente_extrema": 0.0029162811259594193,
+    "motivo": "escenario exploratorio",
+    "dtm_fuente": "DEM_VALLE.tif",
+    "dtm_crs": "EPSG:3116",
+    "dtm_res_x": 2.0,
+    "dtm_res_y": 2.0,
+    "dtm_unidad_vertical": "no declarada; hipótesis metros",
+    "dtm_nodata": "-3.4028230607370965e+38",
+    "dtm_escala": 1.0,
+    "dtm_offset": 0.0,
+    "muestreo": "bilineal por ventanas; sin extrapolación"
   },
   "bus_snapshot": "20261209T024317949988Z",
   "fuente_bus": "Paradas_bus_GeoMedellin.geojson",
@@ -26,6 +54,7 @@
     "malla_500_urbana",
     "malla_1000_urbana",
     "macrozonas_municipal",
-    "macrozonas_urbano_POT"
+    "macrozonas_urbano_POT",
+    "nucleo_urbano"
   ]
 }

@@ -18,7 +18,26 @@
   ],
   "bloque_cv_m": 2000,
   "asociaciones": "Spearman descriptivo sin p-valores convencionales; no causalidad",
-  "red": "piloto parcial; no extrapolación",
+  "red": "núcleo urbano principal y colindancias rurales; red OSM ampliada; alias histórico piloto = núcleo; no extrapolar; cobertura conjunta en tabla cobertura_red_ambitos",
+  "fecha_OSM": "2026-12-04T01:27:28Z",
+  "pendiente_red": {
+    "habilitado": true,
+    "fraccion_longitud_arcos_pendiente_valida": 0.9970837188740406,
+    "fraccion_longitud_arcos_nucleo_pendiente_valida": 0.9974143303489938,
+    "pct_nodos_elevacion_valida": 100.0,
+    "fraccion_longitud_sin_elevacion": 0.0,
+    "fraccion_longitud_pendiente_extrema": 0.0029162811259594193,
+    "motivo": "escenario exploratorio",
+    "dtm_fuente": "DEM_VALLE.tif",
+    "dtm_crs": "EPSG:3116",
+    "dtm_res_x": 2.0,
+    "dtm_res_y": 2.0,
+    "dtm_unidad_vertical": "no declarada; hipótesis metros",
+    "dtm_nodata": "-3.4028230607370965e+38",
+    "dtm_escala": 1.0,
+    "dtm_offset": 0.0,
+    "muestreo": "bilineal por ventanas; sin extrapolación"
+  },
   "siniestralidad": "densidad de registros, no riesgo",
   "insumos": [
     {
@@ -42,8 +61,8 @@
     {
       "producto": "acceso",
       "archivo": "04_Accesibilidad.gpkg",
-      "bytes": 15196160,
-      "modificado_UTC": "2026-12-12T16:58:14.721206188+00:00"
+      "bytes": 21094400,
+      "modificado_UTC": "2026-12-14T21:59:01.333882570+00:00"
     },
     {
       "producto": "movilidad",
@@ -72,6 +91,7 @@
     "sensibilidad_escala",
     "contraste_siniestralidad",
     "cobertura_piloto_red",
+    "cobertura_red_ambitos",
     "inventario_figuras"
   ]
 }

@@ -1,5 +1,8 @@
-﻿ambito,manzanas,pob2018
-municipal,14328,2340237
-urbano_POT,13557,2280900
-piloto_municipal,8332,1532446
-piloto_urbano,8249,1518061
+﻿ambito,manzanas,pob2018,pob_en_ventana_nominal
+municipal,14328,2340237,2338069
+urbano_POT,13557,2280900,2280900
+nucleo_urbano,12993,2192717,2192717
+rural_colindante,121,12547,12547
+nucleo_mas_colindantes,13114,2205264,2205264
+piloto_municipal,12993,2192717,2192717
+piloto_urbano,12993,2192717,2192717

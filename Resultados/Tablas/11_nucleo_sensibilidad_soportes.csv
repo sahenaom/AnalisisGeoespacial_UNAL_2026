@@ -1,0 +1,217 @@
+﻿soporte,criterio,umbral_pct,clase,pob2018,n
+malla_250,sin_min_area,70,0,430864.0,309
+malla_250,sin_min_area,70,1,980195.0,651
+malla_250,sin_min_area,70,2,656569.0,481
+malla_250,sin_min_area,70,3,80758.0,89
+malla_250,sin_min_area,70,4,23246.0,32
+malla_250,sin_min_area,70,Sin clasificación,21085.0,346
+malla_250,sin_min_area,80,0,373406.0,282
+malla_250,sin_min_area,80,1,956521.0,635
+malla_250,sin_min_area,80,2,708774.0,506
+malla_250,sin_min_area,80,3,93135.0,97
+malla_250,sin_min_area,80,4,24447.0,34
+malla_250,sin_min_area,80,Sin clasificación,36434.0,354
+malla_250,sin_min_area,90,0,310012.0,252
+malla_250,sin_min_area,90,1,948964.0,628
+malla_250,sin_min_area,90,2,760025.0,526
+malla_250,sin_min_area,90,3,100274.0,105
+malla_250,sin_min_area,90,4,33174.0,38
+malla_250,sin_min_area,90,Sin clasificación,40268.0,359
+malla_250,elegible_06B,70,0,411357.0,296
+malla_250,elegible_06B,70,1,908005.0,582
+malla_250,elegible_06B,70,2,539528.0,370
+malla_250,elegible_06B,70,3,51400.0,55
+malla_250,elegible_06B,70,4,14762.0,19
+malla_250,elegible_06B,70,Sin clasificación,267665.0,586
+malla_250,elegible_06B,80,0,357930.0,270
+malla_250,elegible_06B,80,1,893160.0,574
+malla_250,elegible_06B,80,2,587305.0,391
+malla_250,elegible_06B,80,3,60570.0,61
+malla_250,elegible_06B,80,4,15963.0,21
+malla_250,elegible_06B,80,Sin clasificación,277789.0,591
+malla_250,elegible_06B,90,0,299475.0,242
+malla_250,elegible_06B,90,1,891922.0,571
+malla_250,elegible_06B,90,2,631350.0,411
+malla_250,elegible_06B,90,3,67661.0,67
+malla_250,elegible_06B,90,4,23257.0,24
+malla_250,elegible_06B,90,Sin clasificación,279052.0,593
+malla_500,sin_min_area,70,0,373465.0,76
+malla_500,sin_min_area,70,1,904942.0,175
+malla_500,sin_min_area,70,2,766285.0,168
+malla_500,sin_min_area,70,3,84563.0,41
+malla_500,sin_min_area,70,4,27564.0,14
+malla_500,sin_min_area,70,Sin clasificación,35898.0,47
+malla_500,sin_min_area,80,0,297100.0,64
+malla_500,sin_min_area,80,1,907702.0,171
+malla_500,sin_min_area,80,2,823712.0,177
+malla_500,sin_min_area,80,3,101141.0,45
+malla_500,sin_min_area,80,4,37257.0,17
+malla_500,sin_min_area,80,Sin clasificación,25805.0,47
+malla_500,sin_min_area,90,0,186358.0,52
+malla_500,sin_min_area,90,1,871433.0,159
+malla_500,sin_min_area,90,2,864715.0,177
+malla_500,sin_min_area,90,3,133394.0,54
+malla_500,sin_min_area,90,4,59324.0,22
+malla_500,sin_min_area,90,Sin clasificación,77493.0,57
+malla_500,elegible_06B,70,0,371888.0,75
+malla_500,elegible_06B,70,1,903705.0,166
+malla_500,elegible_06B,70,2,758759.0,157
+malla_500,elegible_06B,70,3,81984.0,36
+malla_500,elegible_06B,70,4,25931.0,11
+malla_500,elegible_06B,70,Sin clasificación,50450.0,76
+malla_500,elegible_06B,80,0,295523.0,63
+malla_500,elegible_06B,80,1,906465.0,162
+malla_500,elegible_06B,80,2,817734.0,168
+malla_500,elegible_06B,80,3,97451.0,39
+malla_500,elegible_06B,80,4,35624.0,14
+malla_500,elegible_06B,80,Sin clasificación,39920.0,75
+malla_500,elegible_06B,90,0,184781.0,51
+malla_500,elegible_06B,90,1,870196.0,150
+malla_500,elegible_06B,90,2,858737.0,168
+malla_500,elegible_06B,90,3,129704.0,48
+malla_500,elegible_06B,90,4,57691.0,19
+malla_500,elegible_06B,90,Sin clasificación,91608.0,85
+malla_1000,sin_min_area,70,0,215977.0,13
+malla_1000,sin_min_area,70,1,907902.0,46
+malla_1000,sin_min_area,70,2,878179.0,54
+malla_1000,sin_min_area,70,3,104265.0,15
+malla_1000,sin_min_area,70,4,26306.0,5
+malla_1000,sin_min_area,70,Sin clasificación,60088.0,17
+malla_1000,sin_min_area,80,0,95464.0,7
+malla_1000,sin_min_area,80,1,719385.0,39
+malla_1000,sin_min_area,80,2,1177991.0,64
+malla_1000,sin_min_area,80,3,117188.0,17
+malla_1000,sin_min_area,80,4,55612.0,8
+malla_1000,sin_min_area,80,Sin clasificación,27077.0,15
+malla_1000,sin_min_area,90,0,71073.0,6
+malla_1000,sin_min_area,90,1,464388.0,29
+malla_1000,sin_min_area,90,2,1281602.0,61
+malla_1000,sin_min_area,90,3,265849.0,28
+malla_1000,sin_min_area,90,4,67915.0,10
+malla_1000,sin_min_area,90,Sin clasificación,41890.0,16
+malla_1000,elegible_06B,70,0,215977.0,13
+malla_1000,elegible_06B,70,1,907547.0,43
+malla_1000,elegible_06B,70,2,877983.0,53
+malla_1000,elegible_06B,70,3,103664.0,14
+malla_1000,elegible_06B,70,4,25753.0,4
+malla_1000,elegible_06B,70,Sin clasificación,61793.0,23
+malla_1000,elegible_06B,80,0,95464.0,7
+malla_1000,elegible_06B,80,1,719030.0,36
+malla_1000,elegible_06B,80,2,1177795.0,63
+malla_1000,elegible_06B,80,3,116587.0,16
+malla_1000,elegible_06B,80,4,55059.0,7
+malla_1000,elegible_06B,80,Sin clasificación,28782.0,21
+malla_1000,elegible_06B,90,0,71073.0,6
+malla_1000,elegible_06B,90,1,464033.0,26
+malla_1000,elegible_06B,90,2,1281406.0,60
+malla_1000,elegible_06B,90,3,265248.0,27
+malla_1000,elegible_06B,90,4,67362.0,9
+malla_1000,elegible_06B,90,Sin clasificación,43595.0,22
+barrios,sin_min_area,70,0,345825.0,52
+barrios,sin_min_area,70,1,932210.0,113
+barrios,sin_min_area,70,2,795489.0,87
+barrios,sin_min_area,70,3,94314.0,12
+barrios,sin_min_area,70,4,19099.0,5
+barrios,sin_min_area,70,Sin clasificación,5780.0,24
+barrios,sin_min_area,80,0,265411.0,44
+barrios,sin_min_area,80,1,788766.0,103
+barrios,sin_min_area,80,2,916358.0,98
+barrios,sin_min_area,80,3,120573.0,14
+barrios,sin_min_area,80,4,56572.0,9
+barrios,sin_min_area,80,Sin clasificación,45037.0,25
+barrios,sin_min_area,90,0,159533.0,31
+barrios,sin_min_area,90,1,678705.0,95
+barrios,sin_min_area,90,2,1026085.0,104
+barrios,sin_min_area,90,3,176728.0,18
+barrios,sin_min_area,90,4,101020.0,13
+barrios,sin_min_area,90,Sin clasificación,50646.0,32
+barrios,elegible_06B,70,0,345825.0,52
+barrios,elegible_06B,70,1,931666.0,112
+barrios,elegible_06B,70,2,795489.0,87
+barrios,elegible_06B,70,3,92397.0,11
+barrios,elegible_06B,70,4,19099.0,5
+barrios,elegible_06B,70,Sin clasificación,8241.0,26
+barrios,elegible_06B,80,0,265411.0,44
+barrios,elegible_06B,80,1,788222.0,102
+barrios,elegible_06B,80,2,916358.0,98
+barrios,elegible_06B,80,3,118656.0,13
+barrios,elegible_06B,80,4,56572.0,9
+barrios,elegible_06B,80,Sin clasificación,47498.0,27
+barrios,elegible_06B,90,0,159533.0,31
+barrios,elegible_06B,90,1,678161.0,94
+barrios,elegible_06B,90,2,1026085.0,104
+barrios,elegible_06B,90,3,174811.0,17
+barrios,elegible_06B,90,4,101020.0,13
+barrios,elegible_06B,90,Sin clasificación,53107.0,34
+comunas,sin_min_area,70,0,74006.0,1
+comunas,sin_min_area,70,1,579098.0,5
+comunas,sin_min_area,70,2,1528027.0,12
+comunas,sin_min_area,70,3,0.0,0
+comunas,sin_min_area,70,4,11586.0,2
+comunas,sin_min_area,70,Sin clasificación,0.0,1
+comunas,sin_min_area,80,0,74006.0,1
+comunas,sin_min_area,80,1,376098.0,3
+comunas,sin_min_area,80,2,1484318.0,11
+comunas,sin_min_area,80,3,139490.0,2
+comunas,sin_min_area,80,4,118805.0,3
+comunas,sin_min_area,80,Sin clasificación,0.0,1
+comunas,sin_min_area,90,0,0.0,0
+comunas,sin_min_area,90,1,74006.0,1
+comunas,sin_min_area,90,2,1650548.0,12
+comunas,sin_min_area,90,3,349358.0,4
+comunas,sin_min_area,90,4,118805.0,3
+comunas,sin_min_area,90,Sin clasificación,0.0,1
+comunas,elegible_06B,70,0,74006.0,1
+comunas,elegible_06B,70,1,579098.0,5
+comunas,elegible_06B,70,2,1528027.0,12
+comunas,elegible_06B,70,3,0.0,0
+comunas,elegible_06B,70,4,11586.0,2
+comunas,elegible_06B,70,Sin clasificación,0.0,1
+comunas,elegible_06B,80,0,74006.0,1
+comunas,elegible_06B,80,1,376098.0,3
+comunas,elegible_06B,80,2,1484318.0,11
+comunas,elegible_06B,80,3,139490.0,2
+comunas,elegible_06B,80,4,118805.0,3
+comunas,elegible_06B,80,Sin clasificación,0.0,1
+comunas,elegible_06B,90,0,0.0,0
+comunas,elegible_06B,90,1,74006.0,1
+comunas,elegible_06B,90,2,1650548.0,12
+comunas,elegible_06B,90,3,349358.0,4
+comunas,elegible_06B,90,4,118805.0,3
+comunas,elegible_06B,90,Sin clasificación,0.0,1
+macrozonas,sin_min_area,70,0,74006.0,1
+macrozonas,sin_min_area,70,1,582756.0,5
+macrozonas,sin_min_area,70,2,1535955.0,12
+macrozonas,sin_min_area,70,3,0.0,0
+macrozonas,sin_min_area,70,4,0.0,0
+macrozonas,sin_min_area,70,Sin clasificación,0.0,1
+macrozonas,sin_min_area,80,0,74006.0,1
+macrozonas,sin_min_area,80,1,379367.0,3
+macrozonas,sin_min_area,80,2,1488894.0,10
+macrozonas,sin_min_area,80,3,143231.0,3
+macrozonas,sin_min_area,80,4,107219.0,1
+macrozonas,sin_min_area,80,Sin clasificación,0.0,1
+macrozonas,sin_min_area,90,0,0.0,0
+macrozonas,sin_min_area,90,1,74006.0,1
+macrozonas,sin_min_area,90,2,1664561.0,12
+macrozonas,sin_min_area,90,3,346931.0,4
+macrozonas,sin_min_area,90,4,107219.0,1
+macrozonas,sin_min_area,90,Sin clasificación,0.0,1
+macrozonas,elegible_06B,70,0,74006.0,1
+macrozonas,elegible_06B,70,1,582756.0,5
+macrozonas,elegible_06B,70,2,1535955.0,12
+macrozonas,elegible_06B,70,3,0.0,0
+macrozonas,elegible_06B,70,4,0.0,0
+macrozonas,elegible_06B,70,Sin clasificación,0.0,1
+macrozonas,elegible_06B,80,0,74006.0,1
+macrozonas,elegible_06B,80,1,379367.0,3
+macrozonas,elegible_06B,80,2,1488894.0,10
+macrozonas,elegible_06B,80,3,143231.0,3
+macrozonas,elegible_06B,80,4,107219.0,1
+macrozonas,elegible_06B,80,Sin clasificación,0.0,1
+macrozonas,elegible_06B,90,0,0.0,0
+macrozonas,elegible_06B,90,1,74006.0,1
+macrozonas,elegible_06B,90,2,1664561.0,12
+macrozonas,elegible_06B,90,3,346931.0,4
+macrozonas,elegible_06B,90,4,107219.0,1
+macrozonas,elegible_06B,90,Sin clasificación,0.0,1

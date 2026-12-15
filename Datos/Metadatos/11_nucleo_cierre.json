@@ -1,0 +1,133 @@
+{
+  "version": "4.0-nucleo",
+  "fecha_utc": "2026-12-14T23:28:28.673653+00:00",
+  "insumos": {
+    "Datos/Procesados/04_Accesibilidad.gpkg": "10f699842c9c3c79418ef29d1a6e5fcb027ff117a5de9f6e6036324e80793c6c",
+    "Datos/Procesados/Manzanas_Medellin_caracterizadas.gpkg": "27caa3f8fb9147d592ebf16985e13ddb572fc55d1b97b188c170baa651ea4781",
+    "Datos/Procesados/06_Integracion.gpkg": "53b72cc68948f5a75ced467660cd383644a66309f44e63faec3ad8bb44dd7d63",
+    "Datos/Procesados/06B_Nucleo.gpkg": "193fb5b3263e1b69099abf34decdbcdaeb2343059689889169e5075d3ae4fa4b",
+    "Datos/Procesados/07_Heterogeneidad_Nucleo.gpkg": "26ac689e44adeff567c3bb8fef53ab05e5cc8d57136efdf08c47e59870de9a90",
+    "Datos/Originales/Siniestralidad_GeoMedellin_2025.geojson": "7731998f7711a075d72e6e459a3769957865db6c2930c7d6b1ab48c0c1005ef2"
+  },
+  "ambito": "núcleo POT; colindancias aparte; EOD completo",
+  "poblacion": "DANE 2018",
+  "umbrales_m": [
+    400,
+    800,
+    1200
+  ],
+  "sensibilidad_cobertura_pct": [
+    70,
+    80,
+    90
+  ],
+  "concurrencia": "P75 muestra común; descriptiva",
+  "figuras": [
+    {
+      "figura": "11_nucleo_01_recta_red",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_01_recta_red.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_01_recta_red.svg",
+      "estado": "revisar"
+    },
+    {
+      "figura": "11_nucleo_02_deficit_poblacion",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_02_deficit_poblacion.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_02_deficit_poblacion.svg",
+      "estado": "revisar"
+    },
+    {
+      "figura": "11_nucleo_03_pendiente_accesibilidad",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_03_pendiente_accesibilidad.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_03_pendiente_accesibilidad.svg",
+      "estado": "revisar"
+    },
+    {
+      "figura": "11_nucleo_04_contraste_movilidad",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_04_contraste_movilidad.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_04_contraste_movilidad.svg",
+      "estado": "revisar"
+    },
+    {
+      "figura": "11_nucleo_05_contraste_movilidad",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_05_contraste_movilidad.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_05_contraste_movilidad.svg",
+      "estado": "revisar"
+    },
+    {
+      "figura": "11_nucleo_07_contraste_movilidad",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_07_contraste_movilidad.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_07_contraste_movilidad.svg",
+      "estado": "revisar"
+    },
+    {
+      "figura": "11_nucleo_06_accesibilidad_siniestralidad",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_06_accesibilidad_siniestralidad.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_06_accesibilidad_siniestralidad.svg",
+      "estado": "revisar"
+    },
+    {
+      "figura": "11_nucleo_08_concurrencia",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_08_concurrencia.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_08_concurrencia.svg",
+      "estado": "revisar"
+    },
+    {
+      "figura": "11_nucleo_09_enlace_y_paraderos",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_09_enlace_y_paraderos.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_09_enlace_y_paraderos.svg",
+      "estado": "revisar"
+    },
+    {
+      "figura": "11_nucleo_10_colindancias",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_10_colindancias.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_10_colindancias.svg",
+      "estado": "revisar"
+    },
+    {
+      "figura": "11_nucleo_11_MAUP_paraderos",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_11_MAUP_paraderos.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_11_MAUP_paraderos.svg",
+      "estado": "revisar"
+    },
+    {
+      "figura": "11_nucleo_12_LISA_Gi",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_12_LISA_Gi.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_12_LISA_Gi.svg",
+      "estado": "revisar"
+    },
+    {
+      "figura": "11_nucleo_13_consulta_sql",
+      "png": "Resultados/Mapas/11_Nucleo/11_nucleo_13_consulta_sql.png",
+      "svg": "Resultados/Mapas/11_Nucleo/11_nucleo_13_consulta_sql.svg",
+      "estado": "revisar"
+    }
+  ],
+  "tablas": [
+    "inventario_notebooks",
+    "inventario_productos",
+    "resumen_productos",
+    "manzanas_control",
+    "manzanas_sintesis",
+    "manzanas_dimensiones",
+    "manzanas_transicion_red",
+    "tiempos_pareados",
+    "control_soportes",
+    "sensibilidad_soportes",
+    "estabilidad_soportes",
+    "control_siniestros",
+    "contraste_od",
+    "asociaciones_od",
+    "cortes_concurrencia",
+    "escalas_cartograficas",
+    "catalogo_capas",
+    "sql_poblacion",
+    "sql_inventario",
+    "consulta_espacial",
+    "estado_insumos",
+    "seleccion_figuras",
+    "matriz_informe"
+  ],
+  "visor": "generado",
+  "postgis": "ejemplo no ejecutado",
+  "publicacion": "revisión manual; manzanas local"
+}

@@ -1,6 +1,6 @@
 {
   "crs": "EPSG:3116",
-  "ambito": "POT urbano",
+  "ambito": "POT urbano completo; red limitada al nucleo, sin extrapolacion",
   "poblacion": "DANE 2018; punto representativo de manzana",
   "min_area_km2_comun": 0.0625,
   "umbral_cobertura_pct": 95.0,
