@@ -1,0 +1,44 @@
+{
+  "fecha_utc": "2026-12-17T17:39:45.352129+00:00",
+  "capas": {
+    "manzanas": 11125,
+    "barrios": 270,
+    "macrozonas": 16
+  },
+  "bym2": "BYM2_barrios_2f8bf890300186de10df",
+  "p80": {
+    "min_pend_estaciones": 26.138555322942587,
+    "min_pend_bus": 5.347271079467013,
+    "min_pend_salud": 17.547068874320708,
+    "min_pend_economia": 1.3031834489742427
+  },
+  "archivos": {
+    "Datos\\Procesados\\03C_H_manzanas.gpkg": "0a93d4ed793707b0b5c47efeee4af63530774260e6d6fc6655914e0846155529",
+    "Datos\\Procesados\\04_Accesibilidad.gpkg": "10f699842c9c3c79418ef29d1a6e5fcb027ff117a5de9f6e6036324e80793c6c",
+    "Datos\\Procesados\\05_Movilidad.gpkg": "29328c21bd0bae55a2bae778e50aac82928ec227e50031a03a5876cf34d3ec83",
+    "Datos\\Procesados\\11_Sintesis.gpkg": "b26b9a4de8c8715fefc89b20835a536c708b88edb7b8caa56fa48a5adf7281c7",
+    "Datos\\Procesados\\Barrios_Veredas_Medellin.gpkg": "5e67baee3b74661622b6a90de1fc6943039c7ee5d82ea267cd5fbd4f742e6750",
+    "Resultados\\Mapas\\11_Sintesis\\11_diagrama.png": "6b471bc09764830e09b029a90956f01dafa33959ce157d936ce2fba44db10b36",
+    "Resultados\\Mapas\\11_Sintesis\\11_diagrama.svg": "786c117bdbd4e5fdff00678304817986a50a7a675dfe8f97c671bac7ab2f1fc6",
+    "Resultados\\Mapas\\11_Sintesis\\11_mapa_1.png": "e46911d43be550f10b1886049a8a502d811186106798cdb2c9b02710aeb77b04",
+    "Resultados\\Mapas\\11_Sintesis\\11_mapa_2.png": "7048f321c8361900054c301e50bb48d70692677bf4e6976551db1e2cb466a8bc",
+    "Resultados\\Mapas\\11_Sintesis\\11_mapa_3.png": "5438a852a73f63b4a586c6a056cb418def9c66fe1d6f123435c987efd2e1b86a",
+    "Resultados\\Mapas\\11_Sintesis\\11_Visor.html": "b808ade06ea47bee75cc1faaf1b158d54900f3b7dfed09f38b01300ff5c1b77f",
+    "Resultados\\Tablas\\03C_H_barrios.csv": "c83f9dd10bf367e262135b7676a6d38659bbd85787e6a682f69a5d3e3aba943e",
+    "Resultados\\Tablas\\03C_H_contraste_BYM2.csv": "bb2d03a9636c6260668e86b9b85081a808547bf1628cc377bd181afc60af7161",
+    "Resultados\\Tablas\\03C_H_escala.csv": "68d74881bb41be78394d93a2435ad90fd15e30f090b7c7b08bddc9f9634bbe31",
+    "Resultados\\Tablas\\03C_H_estabilidad.csv": "669673a659918f87b8fd7de82ab0d386410b3cb1f456a64dc0de922d9fa9f6ad",
+    "Resultados\\Tablas\\03C_H_frontera.csv": "9128d359bc48cbc86c10c7497895c82ab99fb899da94bd016d1d960b262a8fbb",
+    "Resultados\\Tablas\\03C_H_perfiles.csv": "e66e29101a0886874a8452b52a4451f03a298a74efd6ce5b7e2dab7d42f4f39f",
+    "Resultados\\Tablas\\03C_H_zonas_detalle.csv": "d3956137da33cac257afef88c039175e9b501ca54ed2f8e7d7417e4a0622eb94",
+    "Resultados\\Tablas\\04_equidad_manzanas.csv": "441b57bdddf6415e65f08d027cc8b14441d4117351daf74e1ecafd026e60b146",
+    "Resultados\\Tablas\\05_E_asociaciones.csv": "a7d79297075d80f3519ed2ca5107f44f17bd27a425190322875a96109d6de1c3",
+    "Resultados\\Tablas\\05_E_macrozonas.csv": "809b8f4d717072a3a802e9da00b67625085045d6379e75fcd22d7f4943d7fb68",
+    "Resultados\\Tablas\\07_S_sintesis.csv": "76deed5154fb3466da0cffe6129cd77dcd86f81fc71cf52b94aed4a6ba55553c",
+    "Resultados\\Tablas\\08_B_estado.csv": "f19d06e92b67093cb7592613778869546db09fc1c6c0f46d8ebbde265e5aa375",
+    "Resultados\\Tablas\\08_B_posterior.csv": "2631395905f9f880e43a31b66b888fd96d69949784c95a4a232361e1e01973a5",
+    "Resultados\\Tablas\\08_B_sensibilidad.csv": "03317112c3d4297bb0a5d7bc7339f6653dfe91ea7902a7fc5d3c611532051dcf",
+    "Resultados\\Tablas\\09_F_resumen.csv": "6bdbf358485a3aa7d833bdcc704e5c46ec795fac5ac18f30395c2e3833915306",
+    "Resultados\\Tablas\\11_Sintesis_control.csv": "33249b0cca5251120f805fcd621da9edc41b72d466afa8cee8f8b9f302c3066b"
+  }
+}

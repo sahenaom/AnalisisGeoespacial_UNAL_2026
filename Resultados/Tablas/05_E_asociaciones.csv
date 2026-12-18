@@ -1,0 +1,63 @@
+﻿ambito,x,y,n,rho,rho_min,rho_max,signo_estable,mayor_cambio_al_retirar
+urbanas,tiempo_estaciones,viajes_atraidos,16,0.3147058823529413,0.22499999999999987,0.5964285714285714,True,La Candelaria
+urbanas,tiempo_estaciones,viajes_generados,16,0.273529411764706,0.1749999999999999,0.5464285714285716,True,La Candelaria
+urbanas,tiempo_estaciones,viajes_atraidos_km2_zona,16,-0.5647058823529412,-0.7714285714285715,-0.4714285714285714,True,Villa Hermosa
+urbanas,tiempo_estaciones,viajes_generados_km2_zona,16,-0.5764705882352943,-0.7892857142857143,-0.4857142857142857,True,Villa Hermosa
+urbanas,delta_estaciones,viajes_atraidos,16,-0.20294117647058824,-0.37142857142857144,-0.08928571428571437,True,Robledo
+urbanas,delta_estaciones,viajes_generados,16,-0.19999999999999998,-0.3678571428571429,-0.08571428571428573,True,Robledo
+urbanas,delta_estaciones,viajes_atraidos_km2_zona,16,0.0029411764705882457,-0.11071428571428564,0.18214285714285716,False,La Candelaria
+urbanas,delta_estaciones,viajes_generados_km2_zona,16,0.041176470588235314,-0.06071428571428564,0.22142857142857147,False,La Candelaria
+urbanas,cob15_estaciones,viajes_atraidos,16,-0.2647058823529412,-0.5357142857142858,-0.16428571428571415,True,La Candelaria
+urbanas,cob15_estaciones,viajes_generados,16,-0.2205882352941176,-0.48214285714285726,-0.11071428571428561,True,La Candelaria
+urbanas,cob15_estaciones,viajes_atraidos_km2_zona,16,0.5294117647058824,0.42857142857142866,0.7250000000000001,True,Villa Hermosa
+urbanas,cob15_estaciones,viajes_generados_km2_zona,16,0.5558823529411765,0.4607142857142858,0.7607142857142857,True,Villa Hermosa
+urbanas,pendiente,viajes_atraidos,16,-0.23529411764705874,-0.3785714285714288,-0.09642857142857147,True,Guayabal
+urbanas,pendiente,viajes_generados,16,-0.20588235294117643,-0.3892857142857144,-0.10714285714285714,True,Guayabal
+urbanas,pendiente,viajes_atraidos_km2_zona,16,0.020588235294117584,-0.1607142857142857,0.15000000000000005,False,Guayabal
+urbanas,pendiente,viajes_generados_km2_zona,16,0.08529411764705871,-0.08571428571428559,0.2214285714285715,False,Guayabal
+urbanas,siniestros_km2,viajes_atraidos,16,0.11176470588235296,-0.07857142857142863,0.21071428571428574,False,La Candelaria
+urbanas,siniestros_km2,viajes_generados,16,0.09411764705882357,-0.10000000000000005,0.18928571428571428,False,La Candelaria
+urbanas,siniestros_km2,viajes_atraidos_km2_zona,16,0.36470588235294116,0.22857142857142856,0.575,True,Popular
+urbanas,siniestros_km2,viajes_generados_km2_zona,16,0.3529411764705882,0.21428571428571425,0.5607142857142857,True,Popular
+urbanas,tiempo_bus,viajes_atraidos,16,0.08529411764705874,-0.06071428571428597,0.2750000000000001,False,La Candelaria
+urbanas,tiempo_bus,viajes_generados,16,0.06764705882352941,-0.08214285714285739,0.25357142857142867,False,La Candelaria
+urbanas,tiempo_bus,viajes_atraidos_km2_zona,16,-0.5441176470588237,-0.6999999999999998,-0.4535714285714284,True,Popular
+urbanas,tiempo_bus,viajes_generados_km2_zona,16,-0.5264705882352942,-0.6785714285714286,-0.43214285714285694,True,Popular
+urbanas,tiempo_salud,viajes_atraidos,16,0.05588235294117671,-0.04642857142857129,0.28214285714285736,False,La Candelaria
+urbanas,tiempo_salud,viajes_generados,16,0.10294117647058838,0.007142857142857066,0.3392857142857144,True,La Candelaria
+urbanas,tiempo_salud,viajes_atraidos_km2_zona,16,-0.323529411764706,-0.525,-0.17857142857142866,True,Guayabal
+urbanas,tiempo_salud,viajes_generados_km2_zona,16,-0.31764705882352945,-0.5214285714285715,-0.17142857142857146,True,Guayabal
+urbanas,registros_2025,viajes_atraidos,16,0.7558823529411762,0.7035714285714286,0.8178571428571428,True,San Javier
+urbanas,registros_2025,viajes_generados,16,0.7441176470588236,0.6892857142857143,0.8142857142857145,True,Guayabal
+urbanas,tiempo_estaciones,siniestros_km2,16,-0.3823529411764704,-0.5392857142857143,-0.25,True,Popular
+nucleo95,tiempo_estaciones,viajes_atraidos,13,0.13736263736263732,-0.01398601398601406,0.44755244755244744,False,La Candelaria
+nucleo95,tiempo_estaciones,viajes_generados,13,0.08791208791208795,-0.07692307692307697,0.38461538461538464,False,La Candelaria
+nucleo95,tiempo_estaciones,viajes_atraidos_km2_zona,13,-0.565934065934066,-0.7902097902097903,-0.44755244755244766,True,Villa Hermosa
+nucleo95,tiempo_estaciones,viajes_generados_km2_zona,13,-0.5494505494505495,-0.7762237762237763,-0.42657342657342656,True,Villa Hermosa
+nucleo95,delta_estaciones,viajes_atraidos,13,-0.1703296703296704,-0.4195804195804196,-0.027972027972027986,True,Robledo
+nucleo95,delta_estaciones,viajes_generados,13,-0.13186813186813184,-0.3706293706293706,0.020979020979021015,False,Robledo
+nucleo95,delta_estaciones,viajes_atraidos_km2_zona,13,-0.10989010989010982,-0.27972027972027974,0.06993006993006988,False,La Candelaria
+nucleo95,delta_estaciones,viajes_generados_km2_zona,13,-0.03296703296703294,-0.18181818181818185,0.15384615384615385,False,La Candelaria
+nucleo95,cob15_estaciones,viajes_atraidos,13,-0.0989010989010989,-0.3986013986013986,0.0629370629370629,False,La Candelaria
+nucleo95,cob15_estaciones,viajes_generados,13,-0.04945054945054947,-0.33566433566433573,0.1258741258741259,False,La Candelaria
+nucleo95,cob15_estaciones,viajes_atraidos_km2_zona,13,0.4945054945054945,0.35664335664335667,0.6993006993006993,True,Villa Hermosa
+nucleo95,cob15_estaciones,viajes_generados_km2_zona,13,0.5,0.36363636363636365,0.7132867132867132,True,Villa Hermosa
+nucleo95,pendiente,viajes_atraidos,13,-0.3021978021978021,-0.46153846153846156,-0.14685314685314688,True,Guayabal
+nucleo95,pendiente,viajes_generados,13,-0.24725274725274718,-0.46153846153846156,-0.08391608391608389,True,Guayabal
+nucleo95,pendiente,viajes_atraidos_km2_zona,13,0.03296703296703293,-0.18881118881118883,0.16783216783216787,False,Guayabal
+nucleo95,pendiente,viajes_generados_km2_zona,13,0.14285714285714285,-0.055944055944055916,0.30769230769230776,False,Guayabal
+nucleo95,siniestros_km2,viajes_atraidos,13,0.29670329670329676,0.10489510489510485,0.42657342657342656,True,La Candelaria
+nucleo95,siniestros_km2,viajes_generados,13,0.2802197802197803,0.08391608391608388,0.4125874125874126,True,La Candelaria
+nucleo95,siniestros_km2,viajes_atraidos_km2_zona,13,0.2967032967032968,0.1048951048951049,0.5664335664335665,True,Popular
+nucleo95,siniestros_km2,viajes_generados_km2_zona,13,0.2582417582417582,0.05594405594405596,0.5174825174825174,True,Popular
+nucleo95,tiempo_bus,viajes_atraidos,13,-0.14285714285714282,-0.2867132867132868,0.027972027972027986,False,La Candelaria
+nucleo95,tiempo_bus,viajes_generados,13,-0.1648351648351648,-0.3076923076923078,0.013986013986013884,False,Guayabal
+nucleo95,tiempo_bus,viajes_atraidos_km2_zona,13,-0.5384615384615383,-0.7552447552447552,-0.41258741258741255,True,Popular
+nucleo95,tiempo_bus,viajes_generados_km2_zona,13,-0.47802197802197793,-0.6783216783216782,-0.33566433566433557,True,Popular
+nucleo95,tiempo_salud,viajes_atraidos,13,-0.0879120879120879,-0.22377622377622378,0.1608391608391608,False,La Candelaria
+nucleo95,tiempo_salud,viajes_generados,13,-0.03846153846153846,-0.16783216783216795,0.22377622377622375,False,La Candelaria
+nucleo95,tiempo_salud,viajes_atraidos_km2_zona,13,-0.2912087912087912,-0.5174825174825175,-0.09790209790209782,True,Guayabal
+nucleo95,tiempo_salud,viajes_generados_km2_zona,13,-0.2527472527472527,-0.4755244755244755,-0.04895104895104889,True,Guayabal
+nucleo95,registros_2025,viajes_atraidos,13,0.8021978021978021,0.7482517482517482,0.8461538461538463,True,La Candelaria
+nucleo95,registros_2025,viajes_generados,13,0.7802197802197801,0.7202797202797203,0.8461538461538463,True,Guayabal
+nucleo95,tiempo_estaciones,siniestros_km2,13,-0.23626373626373623,-0.4195804195804196,-0.027972027972027944,True,La Candelaria

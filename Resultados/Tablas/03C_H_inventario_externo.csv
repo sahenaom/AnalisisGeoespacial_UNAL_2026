@@ -1,0 +1,5 @@
+﻿grupo,total,en_ventana,externos_en_ventana,fuera_ventana,sitios_ventana,sitios_totales,conteos_coinciden,margen_2km_sin_cubrir_m2
+estaciones,81,80,8,1,80,81,True,0.0
+bus,3590,3584,200,6,3584,3590,True,0.0
+salud,260,238,47,22,238,260,True,0.0
+economia,22483,20381,7104,2102,20381,22483,True,0.0
