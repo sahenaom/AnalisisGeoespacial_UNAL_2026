@@ -1,13 +1,13 @@
-﻿# Presentaciones
+# Presentaciones
 
-Presentaciones elaboradas para el curso de Análisis Geoespacial de la Universidad Nacional de Colombia, semestre 2026-II.
+Curso de Análisis Geoespacial · Universidad Nacional de Colombia · 2026-II.
 
-## 01. Presentación inicial
+## [02. Presentación final (PowerPoint)](02_Presentaci%C3%B3n_final.pptx)
 
-Archivo: 01_Presentacion_inicial.pptx
+Material de sustentación final del curso, 18 de diciembre de 2026.
 
-Planteamiento de la investigación, marco conceptual, propuesta metodológica y ejercicio exploratorio de las relaciones espaciales entre territorio, movilidad y accesibilidad en Medellín.
+## [01. Presentación inicial (PowerPoint)](01_Presentacion_inicial.pptx)
 
-## 02. Presentación final
+Planteamiento de la investigación, marco conceptual, propuesta metodológica y ejercicio exploratorio de territorio, movilidad y accesibilidad.
 
-Pendiente de elaboración.
+[Consultar el artículo final (PDF)](../Articulo/main.pdf).
