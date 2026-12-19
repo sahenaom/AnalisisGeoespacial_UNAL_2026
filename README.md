@@ -4,7 +4,7 @@
 
 ## Entrega final
 
-- **[Leer artículo científico (PDF)](Articulo/main.pdf)**
+- **[Descargar artículo científico (PDF)](https://github.com/sahenaom/AnalisisGeoespacial_UNAL_2026/raw/refs/heads/main/Distribucion_espacial_de_la_siniestralidad_vial_en_Medellin_2025.pdf)**
 - **[Presentación final (PowerPoint)](Presentaciones/02_Presentaci%C3%B3n_final.pptx)**
 - [Presentación inicial](Presentaciones/01_Presentacion_inicial.pptx)
 - [Notebook del artículo](Notebooks/12_Siniestralidad_vial_modelacion_espacial.ipynb)
