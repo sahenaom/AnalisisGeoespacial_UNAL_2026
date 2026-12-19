@@ -1,6 +1,6 @@
 # Artículo científico — entrega final
 
-## [Leer o descargar el artículo completo (PDF)](main.pdf)
+## [Descargar artículo completo (PDF)](https://github.com/sahenaom/AnalisisGeoespacial_UNAL_2026/raw/refs/heads/main/Distribucion_espacial_de_la_siniestralidad_vial_en_Medellin_2025.pdf)
 
 **Distribución espacial y factores territoriales asociados a la siniestralidad vial en Medellín, 2025: un análisis geoespacial multiescalar.**
 
