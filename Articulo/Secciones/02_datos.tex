@@ -1,0 +1,16 @@
+\section{Área de estudio y datos}
+La ventana analítica corresponde al núcleo urbano continuo delimitado a partir del suelo urbano del Plan de Ordenamiento Territorial (POT), conservando su componente continuo principal. Las divisiones oficiales se disuelven por código y se intersectan con dicha ventana; se conservan las intersecciones de área positiva. Se obtienen 293 unidades, que incluyen barrios y otras divisiones territoriales. Las operaciones se realizan en el sistema proyectado EPSG:3116.
+
+\begin{figure}[H]\centering\includegraphics[width=.78\linewidth,height=.48\textheight,keepaspectratio]{Figuras/puntos.pdf}\caption{Ventana urbana y distribución puntual de registros de 2025.}\label{fig:puntos}\end{figure}
+\begin{table}[ht]\centering\caption{Insumos y variables analíticas.}\label{tab:datos}
+\begin{tabular}{p{3.5cm}p{3cm}p{6cm}}\toprule
+Insumo & Temporalidad & Uso \\ \midrule
+GeoMedellín, siniestros & 2025 & Conteo de registros puntuales \\
+DANE, CNPV & 2018 & Población por manzana \\
+Equipamientos & Por verificar & Conteo de registros de equipamientos \\
+Unidades económicas & Por verificar & Conteo de establecimientos registrados, no empleos \\
+Divisiones y núcleo urbano & Por verificar & Área y relaciones de vecindad \\ \bottomrule
+\end{tabular}\end{table}
+La población se asigna mediante puntos representativos de manzanas; los equipamientos y unidades económicas se agregan por localización y multiplicidad registrada. No se exige disponibilidad de tiempos de acceso peatonal. Las tres covariables suman 2.192.717 habitantes censales, 3.787 registros de equipamientos y 13.277 de unidades económicas en la ventana. La asignación no presentó ambigüedades ni pérdidas entre los registros seleccionados. La diferencia temporal entre fuentes limita la interpretación.
+\input{Tablas/control}
+Del total original, 701 eventos quedan fuera de la ventana continua y cuatro presentan asignación ambigua entre divisiones. Se conserva el 97,67\% del archivo en la modelación territorial. Las mallas retienen los cuatro eventos ambiguos porque utilizan una regla de asignación por coordenadas. El promedio aritmético de conteos por unidad es 100,73, sin que ello represente una unidad típica debido a la heterogeneidad de áreas.

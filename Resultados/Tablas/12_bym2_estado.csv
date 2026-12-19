@@ -1,0 +1,2 @@
+﻿n,cadenas,tune,draws,target_accept,divergencias,limite_profundidad,BFMI_min,Rhat_max,ESS_bulk_min,ESS_tail_min,diagnostico_favorable
+293,4,2000,1000,0.99,1,0,0.9294788627276106,1.007140633586413,4243.536439489311,2038.4654034825096,False

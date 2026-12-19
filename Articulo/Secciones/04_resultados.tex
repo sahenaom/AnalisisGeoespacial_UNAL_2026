@@ -1,0 +1,48 @@
+\section{Resultados}
+\subsection{Distribución y dependencia}
+La distribución puntual (figura~\ref{fig:puntos}) muestra la localización de los eventos registrados dentro de la ventana urbana. Los conteos y las intensidades deben interpretarse conjuntamente: el primero mide carga registrada y el segundo concentración por superficie. La mediana de intensidad es 218,84 registros/km$^2$ y el cuartil superior comienza en 402,08. Lalinde registra 776 eventos y 3.372,37 registros/km$^2$; Barrio Colombia registra 1.042 y 2.593,57, respectivamente. Barrio Colón alcanza 1.501,70 registros/km$^2$ con 538 eventos.
+
+\begin{figure}[H]\centering\includegraphics[width=.78\linewidth,height=.48\textheight,keepaspectratio]{Figuras/Y.pdf}\caption{Conteo territorial de eventos registrados.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=.78\linewidth,height=.48\textheight,keepaspectratio]{Figuras/intensidad.pdf}\caption{Intensidad territorial de registros por km$^2$.}\end{figure}
+El índice global de Moran fue $I=0,2671$ ($p=0,001$). Se identificaron 17 unidades sin vecinos. El diagrama de dispersión muestra la relación positiva entre intensidad estandarizada y rezago espacial; su pendiente no coincide exactamente con Moran debido a las filas nulas.
+
+\begin{figure}[H]\centering\includegraphics[width=.78\linewidth,height=.48\textheight,keepaspectratio]{Figuras/moran_scatter.pdf}\caption{Diagrama de dispersión de Moran de la intensidad territorial.}\end{figure}
+La clasificación local completa contiene 293 unidades no significativas al 5\% tras el ajuste FDR. El menor valor ajustado es 0,0977. La evidencia global de dependencia no implica que cada agrupamiento local sea identificable con el control de multiplicidad empleado. No se identifican conglomerados HH confirmados.
+
+\begin{figure}[H]\centering\includegraphics[width=.78\linewidth,height=.48\textheight,keepaspectratio]{Figuras/lisa.pdf}\caption{Clasificación local de Moran tras corrección FDR. NS: no significativo.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=.85\linewidth,height=.48\textheight,keepaspectratio]{Figuras/conteos.pdf}\caption{Distribución de los 293 conteos territoriales.}\end{figure}
+La mediana es 75 registros, el rango intercuartílico 25--126, el máximo 1.042 y 18 unidades no registran eventos. La asimetría motiva examinar la dispersión condicional, aunque por sí sola no demuestra sobredispersión del modelo.
+\subsection{Covariables y ajuste}
+Las densidades de población, equipamientos y unidades económicas se representan individualmente para reconocer sus diferencias territoriales antes de interpretar los modelos.
+
+\begin{figure}[H]\centering\includegraphics[width=.78\linewidth,height=.48\textheight,keepaspectratio]{Figuras/dens_poblacion.pdf}\caption{Densidad de población censal (habitantes/km$^2$).}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=.78\linewidth,height=.48\textheight,keepaspectratio]{Figuras/dens_equipamientos.pdf}\caption{Densidad de equipamientos registrados (registros/km$^2$).}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=.78\linewidth,height=.48\textheight,keepaspectratio]{Figuras/dens_unidades_economicas.pdf}\caption{Densidad de unidades económicas registradas (registros/km$^2$).}\end{figure}
+La correlación de Spearman entre población y unidades económicas fue 0,825; entre población y equipamientos, 0,361; y entre equipamientos y unidades económicas, 0,441. Los VIF respectivos fueron 3,62, 2,11 y 4,68. Aunque inferiores a cinco, indican que debe considerarse la colinealidad al interpretar los efectos parciales.
+\begin{figure}[H]\centering\includegraphics[width=.92\linewidth]{Figuras/covariables.pdf}\caption{Correlaciones de Spearman y factores de inflación de varianza. El umbral VIF=5 es orientativo, no una prueba formal.}\end{figure}
+\input{Tablas/modelos}
+\begin{figure}[H]\centering\includegraphics[width=.92\linewidth]{Figuras/ajuste.pdf}\caption{Dispersión de Pearson (eje logarítmico) y Moran residual por familia y especificación. M0: intercepto; M1: población; M2: tres covariables.}\end{figure}
+El modelo NB2 M2 presenta el menor AIC entre los modelos globales considerados y reduce la dispersión de 122,58 a 1,26 frente a Poisson M2. Persiste autocorrelación residual ($I=0,1333$, $p=0,002$).
+\begin{figure}[H]\centering\includegraphics[width=.88\linewidth]{Figuras/coeficientes.pdf}\caption{Razones de intensidades M2 de Poisson y NB2 e intervalos nominales del 95\%. La estandarización se recalcula por escenario.}\label{fig:coef}\end{figure}
+La densidad de equipamientos presenta una razón de intensidades de 1,483 (IC 95\%: 1,285--1,711). Para población es 0,786 (0,626--0,986), y para unidades económicas 0,998 (0,790--1,261). No son efectos causales.
+Los residuos de Pearson permiten localizar discrepancias entre conteos observados y ajustados. Lalinde y Barrio Colombia presentan residuos NB2 de 9,81 y 8,41; El Compromiso alcanza 5,55. Estos valores son diagnósticos descriptivos, no pruebas locales de significancia.
+
+\begin{figure}[H]\centering\includegraphics[width=.78\linewidth,height=.48\textheight,keepaspectratio]{Figuras/res_Poisson.pdf}\caption{Residuos de Pearson del modelo Poisson M2.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=.78\linewidth,height=.48\textheight,keepaspectratio]{Figuras/res_NB2.pdf}\caption{Residuos de Pearson del modelo NB2 M2.}\end{figure}
+\subsection{Sensibilidad territorial y multiescalar}
+En las 196 unidades interiores, la asociación positiva de equipamientos se mantiene (1,229; IC 95\%: 1,096--1,378), mientras los intervalos de población y unidades económicas incluyen uno. El Moran residual del NB2 M2 disminuye a 0,0445 ($p=0,228$); en las 272 unidades que conservan al menos 95\% de área es 0,1294 ($p=0,004$). La ausencia de significancia en el interior no demuestra independencia espacial.
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{Figuras/escalas.pdf}\caption{Izquierda: Moran global de intensidad por tamaño de celda; las tres mallas conservan 29.518 eventos y presentan $p=0,001$. Derecha: Moran residual del NB2 M2 según delimitación. Los contrastes corresponden a hipótesis y soportes distintos.}\label{fig:escalas}\end{figure}
+
+\subsection{Modelo espacial: evaluación del segundo ajuste}
+El segundo muestreo requirió 683 segundos. Se obtuvieron 4.000 muestras posteriores y una divergencia (cadena 2, muestra 664, numeración desde uno), sin saturación de profundidad. El máximo de $\widehat R$ y los tamaños efectivos satisfacen los criterios, pero la divergencia impide aceptar el ajuste según el protocolo establecido. Las trazas se presentan en el anexo. La figura~\ref{fig:exploratorio} documenta la sensibilidad de los coeficientes al modelo espacial, exclusivamente como diagnóstico exploratorio: no constituye evidencia confirmatoria ni reemplaza la inferencia principal. El cambio de signo de población y la mayor razón de intensidad económica ilustran por qué no debe interpretarse el NB2 como una identificación causal. No se ha validado la adecuación predictiva espacial.
+\begin{table}[ht]\centering\caption{Diagnósticos del segundo ajuste BYM2.}\label{tab:bym}\begin{tabular}{lrrl}\toprule Indicador & Observado & Criterio & Evaluación\\\midrule Divergencias & 1 & 0 & No cumple\\ $\widehat R$ máximo & 1,0071 & $\leq1,01$ & Cumple\\ ESS bulk mínimo & 4244 & $\geq400$ & Cumple\\ ESS tail mínimo & 2038 & $\geq400$ & Cumple\\ BFMI mínimo & 0,929 & $\geq0,30$ & Cumple\\ Profundidad máxima alcanzada & 0 & 0 & Cumple\\\bottomrule\end{tabular}\end{table}
+\begin{figure}[H]\centering\includegraphics[width=.9\linewidth]{Figuras/bym2_exploratorio.pdf}\caption{Contraste exploratorio de coeficientes. Los intervalos BYM2 son cuantiles posteriores 2,5 y 97,5\%; el ajuste presenta una divergencia y no se acepta para inferencia.}\label{fig:exploratorio}\end{figure}
+\subsection{Síntesis territorial de resultados}
+La síntesis combina el cuartil superior de intensidad (74 unidades) con un residuo de Pearson NB2 de al menos dos, como criterio descriptivo de discrepancia positiva. Se identifican 9 unidades con ambos criterios, 65 únicamente con intensidad alta y 1 únicamente con residuo elevado. No se interpreta el umbral residual como contraste de significancia. No se incorpora el BYM2 no validado ni se atribuye significancia local a estas categorías. La coincidencia permite seleccionar lugares para auditoría de datos y estudios de exposición, no ordenar riesgo vial.
+
+\begin{figure}[H]\centering\includegraphics[width=.78\linewidth,height=.48\textheight,keepaspectratio]{Figuras/sintesis_final.pdf}\caption{Síntesis descriptiva de intensidad observada y discrepancia positiva respecto al NB2 M2.}\end{figure}

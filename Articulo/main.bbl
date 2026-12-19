@@ -1,0 +1,10 @@
+\begin{thebibliography}{8}
+\bibitem[Aguero-Valverde and Jovanis(2006)]{aguero2006} Aguero-Valverde, J. and Jovanis, P. P. (2006). Spatial analysis of fatal and injury crashes in Pennsylvania. \emph{Accident Analysis and Prevention}, 38, 618--625. \url{https://doi.org/10.1016/j.aap.2005.12.006}.
+\bibitem[Aguero-Valverde(2013)]{aguero2013} Aguero-Valverde, J. (2013). Multivariate spatial models of excess crash frequency at area level: Case of Costa Rica. \emph{Accident Analysis and Prevention}, 59, 365--373. \url{https://doi.org/10.1016/j.aap.2013.06.014}.
+\bibitem[Anselin(1995)]{anselin1995} Anselin, L. (1995). Local indicators of spatial association -- LISA. \emph{Geographical Analysis}, 27, 93--115.
+\bibitem[Benjamini and Hochberg(1995)]{benjamini1995} Benjamini, Y. and Hochberg, Y. (1995). Controlling the false discovery rate. \emph{JRSS B}, 57, 289--300.
+\bibitem[Cameron and Trivedi(2013)]{cameron2013} Cameron, A. C. and Trivedi, P. K. (2013). \emph{Regression Analysis of Count Data}. Cambridge University Press.
+\bibitem[Moran(1950)]{moran1950} Moran, P. A. P. (1950). Notes on continuous stochastic phenomena. \emph{Biometrika}, 37, 17--23.
+\bibitem[Openshaw(1984)]{openshaw1984} Openshaw, S. (1984). \emph{The Modifiable Areal Unit Problem}. Geo Books.
+\bibitem[Riebler et al.(2016)]{riebler2016} Riebler, A., S\o rbye, S. H., Simpson, D. and Rue, H. (2016). An intuitive Bayesian spatial model for disease mapping that accounts for scaling. \emph{Statistical Methods in Medical Research}, 25, 1145--1165.
+\end{thebibliography}
